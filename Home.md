@@ -2,9 +2,9 @@
 
 This page points you to all the resources of the user documentation refactoring project of Team Navigators.
 
-##Source:
+## Source:
 
-[User documentation](https://moodle.unistra.fr/mod/forum/discuss.php?d=9416)
+SAP Joule [User documentation](https://help.sap.com/docs/joule)
 
 ## Templates
 
