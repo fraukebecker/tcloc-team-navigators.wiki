@@ -1,5 +1,3 @@
-## Welcome
-
 This page points you to all the resources of the user documentation refactoring project of Team Navigators.
 
 ## Source
