@@ -2,7 +2,7 @@
 
 This page points you to all the resources of the user documentation refactoring project of Team Navigators.
 
-## Source:
+## Source
 
 SAP Joule [User documentation](https://help.sap.com/docs/joule)
 
