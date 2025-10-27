@@ -2,8 +2,6 @@
 
 # How to Activate and Start a Conversation with Joule
 
-## Opening Joule
-
 This procedure guides you through enabling Joule and asking your first question.
 
 _Prerequisites: You have access to an SAP application with Joule integrated (e.g., SAP S/4HANA Cloud)._
@@ -43,3 +41,9 @@ _Prerequisites: You have access to an SAP application with Joule integrated (e.g
 ![Joule Conversation Expiry Screen](https://help.sap.com/doc/3fdd7b321eb24d1b9d40605dce822e84/CLOUD/en-US/loioa22b3fb10f0242f8b86be0fe1467873f_LowRes.png)
 
 *Picture 2: Joule conversation expiration notification with button to start a new conversation*
+
+# Configuring our Custom Domain for Joule
+
+> **Note: Prerequisites**  
+> _You must be a subaccount administrator in order to subscribe to the_ Custom Domain Manager _for the Joule BTP account._
+
