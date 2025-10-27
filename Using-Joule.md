@@ -44,6 +44,16 @@ _Prerequisites: You have access to an SAP application with Joule integrated (e.g
 
 # Configuring our Custom Domain for Joule
 
+Configure a custom domain to integrate Joule seamlessly into your company's digital environment.
+
+## Task Topic 1: How to Plan Your Custom Domain Configuration
+
+This procedure guides you through the prerequisites and planning steps before configuration.
+
 > **Note: Prerequisites**  
-> _You must be a subaccount administrator in order to subscribe to the_ Custom Domain Manager _for the Joule BTP account._
+> _You must be a_ subaccount administrator _in order to subscribe to the_ Custom Domain Manager _for the Joule BTP account._
+
+
+
+
 
