@@ -28,12 +28,16 @@ _Prerequisites: You have access to an SAP application with Joule integrated (e.g
 * Click the icon to open the chat panel.
 
 ![Joule Single Logout Diagram](https://help.sap.com/doc/3fdd7b321eb24d1b9d40605dce822e84/CLOUD/en-US/loio94cc9740853141c8b197f2269637883c_HiRes.png)
-*Above: A picture of Joule's chat panel*
+*Picture 1: A picture of Joule's chat panel*
 
 ### 3. Ask a Question:
 
 * Type your question or request in the chat input field using natural language.
 
-* Press <kbd class="keyword key key">Enter</kbd> to submit your query. Joule will generate a response based on your business data and context.
+* Press <kbd class="keyword key key">Enter</kbd> to submit your question. Joule will generate a response based on the context you provide it.
 
+> **Note: Conversation Expiration**  
+> Your chat will automatically end after 8 hours of inactivity. To start a new chat, select the <kbd class="keyword key key">New Conversation</kbd> button in the notification you receive
 
+![Joule Conversation Expiry Screen](https://help.sap.com/doc/3fdd7b321eb24d1b9d40605dce822e84/CLOUD/en-US/loioa22b3fb10f0242f8b86be0fe1467873f_LowRes.png)
+*Picture 2: Joule conversation expiration notification with button to start a new conversation*
