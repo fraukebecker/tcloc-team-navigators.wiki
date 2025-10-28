@@ -46,12 +46,47 @@ _Prerequisites: You have access to an SAP application with Joule integrated (e.g
 
 Configure a custom domain to integrate Joule seamlessly into your company's digital environment.
 
-## Task Topic 1: How to Plan Your Custom Domain Configuration
+## 1. Getting Started
 
-This procedure guides you through the prerequisites and planning steps before configuration.
+This procedure guides you through the prerequisites and planning steps to help you configure a custom domain to allow Joule to be served from your company's domain.
+
+### Subscribe to the Custom Domain Manager
+
+To use the Custom Domain Manager:
+
+1. Go to your subaccount in the SAP BTP cockpit
+2. Open the **Instances and Subscriptions** tab  
+3. Subscribe to the Custom Domain Manager
+
+For setup details, see: Custom Domain Manager documentation - Initial Setup [MAKE THIS A HYPER LINK LATER!]
 
 > **Note: Prerequisites**  
-> _You must be a_ subaccount administrator _in order to subscribe to the_ Custom Domain Manager _for the Joule BTP account._
+> _You must be a_ **subaccount administrator** _in order to subscribe to the_ **Custom Domain Manager** _for the Joule BTP account._
+> _You must be a_ **Custom Domain Administrator** _to perform the following steps._
+
+## 2. Configure a Custom Domain
+
+1. Log in to the Custom Domain Manager with your credentials
+2. Follow the custom domain configuration procedure
+3. Add the custom domain as a trusted domain in the Joule BTP account
+
+For configuration details, see: Manage Reserved and Custom Domains [MAKE THIS A HYPER LINK LATER!]
+
+## 3. Configure Trusted Domain in SAP BTP
+
+To add and configure a trusted domain:
+
+1. Go to your subaccount and choose **Security Settings**
+2. Choose **+ (Add)**
+3. Enter the host name for the trusted domain (example: `https://store.example.com`)
+4. Save your entries
+
+> **Note**  
+> _The total length of all trusted domains cannot exceed 2048 characters.._
+
+For more information, see: Configure Trusted Domains for Multi-environment Subaccounts [MAKE THIS A HYPER LINK LATER!]
+
+
 
 
 
