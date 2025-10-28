@@ -86,6 +86,56 @@ To add and configure a trusted domain:
 
 For more information, see: Configure Trusted Domains for Multi-environment Subaccounts [MAKE THIS A HYPER LINK LATER!]
 
+----
+
+## 4. OpenID Configurations in the SAP Identity Authentication Tenant
+
+To configure OpenID for Joule authorization:
+
+1. Sign in to the SAP Cloud Identity Services administration console
+2. Under **Applications and Resources**, choose **Applications**
+3. Select or create the Joule application
+4. Choose the **Trust** tab
+5. Under **SINGLE SIGN-ON**, choose **OpenID Connect Configuration**
+6. Enter these communication settings:
+
+   - **Name**: Provide a name of your choice
+   - **Redirect URIs**: Add redirection URIs (up to 20)
+   - **Front-Channel Logout URIs**: Optional (up to 20)
+   - **Back-Channel Logout URI**: Optional (up to 20)
+
+7. **Optional**: Under **Identity Provider Certificate**, select certificate if needed
+8. Select these grant types:
+   - **Authorization Code**
+   - **Authorization Code / Enforce PKCE (S256)**
+9. Save your selection
+
+**Note:** Search for applications by name or create new ones if needed.
+
+For more information, see: OpenID Connect Application Configurations
+
+----
+
+## Integrating Joule into Applications Using Custom Domains
+
+### Configure the Trusted Domain in SAP BTP
+
+To allow Joule to work with your custom domain:
+
+1. Go to your subaccount and choose **Security Settings**
+2. Choose **+ (Add)**
+3. Enter the host name for the trusted domain (example: `https://store.example.com`)
+4. Save your entries
+
+**Prerequisites:** You need a subaccount administrator role
+
+**Notes:**
+- The total length of all trusted domains cannot exceed 2048 characters
+- Include port numbers if needed (example: `https://axyz01.sap.test.cust:44380`)
+- Changes take approximately 2 hours to activate
+
+For more information, see: Configure Trusted Domains for Multi-environment Subaccounts
+
 
 
 
