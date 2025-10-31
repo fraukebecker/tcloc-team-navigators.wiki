@@ -1,6 +1,6 @@
 # Before you begin
 
-#### [Intended user: text/icon TBC]
+**[Intended user: text/icon TBC]**
 
 This section contains instructions for how to unsubscribe from Joule. 
 
