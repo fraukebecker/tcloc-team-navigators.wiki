@@ -9,7 +9,7 @@ SAP Joule [User documentation](https://help.sap.com/docs/joule)
 The documentation was overhauled using these templates:
 
 * [Concept template](/tcloc-team-navigators/wiki/Template-concept)
-* [Reference template](/tcloc-team-navigators/wiki/Template-reference)
+* [Reference template](/fraukebecker/tcloc-team-navigators/wiki/Template-referencee)
 * [Task template](/tcloc-team-navigators/wiki/Template-task)
 
 ## Work plan
