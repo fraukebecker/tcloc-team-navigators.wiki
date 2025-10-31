@@ -8,9 +8,9 @@ With your tenant administrator credentials, you can access the Joule Admin Cente
 
 ## Steps
 1. Expand the Joule tenant subscription **das-application**.<br>
-![das-application subscription within the Business Technology Platfrom Cockpit](url)
+<img src="/fraukebecker/tcloc-team-navigators/blob/main/BTP_das-application.png" alt="das-application subscription within the Business Technology Platfrom Cockpit" width="500" height="400"><br>
 1. Click **Go to Application** to fetch the Joule tenant URL.<br>
-![UI element Go to Application to fetch Joule tenant URL](url)
+<img src="/fraukebecker/tcloc-team-navigators/blob/main/BTP_fetch_URL.png" alt="UI element Go to Application to fetch Joule tenant URL" width="500" height="400"><br>
 1. Get the Joule tenant URL and append `/admin` to form the Admin Center URL for your Joule tenant `<Joule tenant URL>/admin`.<br>
 1. Paste the URL into your browser and log in to the Admin Center with your tenant admin credentials.
 
