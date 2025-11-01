@@ -1,0 +1,21 @@
+## To create a BTP Global Account, follow these simple steps:
+
+1. Your company’s IT Contact will receive a welcome email from SAP ([no.reply.provisioning@sap.com](mailto:no.reply.provisioning@sap.com)).
+2. Look for a second email that includes your login details and an S-user ID.
+3. Use the link in the email or go to the SAP BTP Cockpit Home directly: https://account.hana.ondemand.com/#/home/welcome.
+4. Log in with the global account administrator credentials provided in your email.
+5. Once logged in, you will see your global account(s) in the SAP BTP Cockpit.
+
+After creating your global account, it is recommended:
+- Add at least one more global account administrator for support and backup.
+- Optionally, rename your global account to something easier to recognize.
+- Review your account entitlements to see the resources and services available.
+
+Remember, only the IT Contact initially has access and is responsible for adding other administrators and managing user roles.
+
+This process gives you a secure way to start managing subaccounts, users, and services on SAP BTP.[1] [2]
+
+[1](https://help.sap.com/docs/btp/sap-business-technology-platform/getting-global-account)
+[2](https://developers.sap.com/tutorials/btp-ea-onboard-02-ga..html)
+Detailed instructions for obtaining a BTP global account can be found in the learning journey published on the official SAP website.
+[Detailed-instructions-for-obtaining-a-BTP-global-account](https://developers.sap.com/tutorials/btp-ea-onboard-02-ga.html))
