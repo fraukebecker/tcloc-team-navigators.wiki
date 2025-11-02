@@ -3,6 +3,8 @@ The Joule Admin Center is a tenant-specific user interface for customers within 
 
 Find the Joule Admin Center here: **BTP Cockpit** > **Subaccount Overview** > **Instances and Subscriptions**
 
+## Detailed Overview
+
 The customer's tenant administrator can see the Joule configurations that are available for customization for the Joule assistant in the respective tenant.
 
 Currently, the following configurations are supported for customization:
