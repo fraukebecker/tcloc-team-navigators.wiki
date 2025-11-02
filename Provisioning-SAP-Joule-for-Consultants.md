@@ -1,7 +1,7 @@
 ### What is A BTP Global Account?
 A BTP Global Account is the main account you get when your organization or partner signs a contract with SAP. It is the base where you manage everything like smaller accounts (called subaccounts), users, service entitlements, and usage limits.
 
-### what should SAP Joule for Consultants do to have a BTP Global Account?
+### What should SAP Joule for Consultants do to have a BTP Global Account?
 Once your company completes the commercial agreements, SAP assigns an entitlement for this service to your BTP global account. This allow you set up and use SAP Joule in a special subaccount.
 
 ### What to do If you already have a BTP global account?
