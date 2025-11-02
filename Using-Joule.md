@@ -1,144 +1,218 @@
 # *WORK IN PROGRESS*
 
-# How to Activate and Start a Conversation with Joule
+-----------------------------------------
+# Joule Documentation
 
-This procedure guides you through enabling Joule and asking your first question.
+## Table of Contents
+- [Using SAP Joule](#using-sap-joule)
+  - [Configure Custom Domain for Joule](#configure-custom-domain-for-joule)
+  - [Integrate Joule into Applications Using Custom Domains](#integrate-joule-into-applications-using-custom-domains)
+- [Using Joule with Microsoft 365 Copilot](#using-joule-with-microsoft-365-copilot)
+  - [Roles and Authorizations for Joule with Microsoft 365 Copilot in Microsoft Teams](#roles-and-authorizations-for-joule-with-microsoft-365-copilot-in-microsoft-teams)
+  - [Integrating Joule with Microsoft 365 Copilot](#integrating-joule-with-microsoft-365-copilot)
+  - [Limitations for Joule with Microsoft 365 Copilot](#limitations-for-joule-with-microsoft-365-copilot)
+- [Integrating Joule with SAP Systems](#integrating-joule-with-sap-systems)
+  - [Run Booster for Joule Integration](#run-booster-for-joule-integration)
 
-_Prerequisites: You have access to an SAP application with Joule integrated (e.g., SAP S/4HANA Cloud)._
+---
 
-### 1. Activate Joule:
+## Using SAP Joule
+#### Difficulty: Beginner
 
-* Navigate to your user profile or settings within your SAP application.
+### What Joule Does
+Joule is a digital assistant that helps you work with your SAP applications using natural language.
 
-* Locate the "Joule" or "Digital Assistant" settings.
+### How to Use Joule
 
-* Toggle the switch to the "On" position.
+1. **Open Joule**
+   - Click the Joule spark icon in your SAP application header
+   - A welcome screen with a chat panel will open
 
-> **Note: Logout**  
-> Logging out of any SAP application automatically logs you out of Joule across all applications. This Single Logout (SLO) is a security feature.
+![Image of the Joule Welcome Screen](https://help.sap.com/doc/3fdd7b321eb24d1b9d40605dce822e84/CLOUD/en-US/loio94cc9740853141c8b197f2269637883c_HiRes.png)
 
->Configue Log Out [Link coming soon!]
-
-### 2. Open the Chat Panel:
-
-* Look for the Joule icon (a spark or chat bubble) in the application's header bar.
-
-* Click the icon to open the chat panel.
-
-![Joule Single Logout Diagram](https://help.sap.com/doc/3fdd7b321eb24d1b9d40605dce822e84/CLOUD/en-US/loio94cc9740853141c8b197f2269637883c_HiRes.png)
-
-*Picture 1: A picture of Joule's chat panel*
-
-### 3. Ask a Question:
-
-* Type your question or request in the chat input field using natural language.
-
-* Press <kbd class="keyword key key">Enter</kbd> to submit your question. Joule will generate a response based on the context you provide it.
+2. **Ask Questions**
+   - Type your question in the box that says _"Write a reply..."_
+   - Press Enter or click Send
+   - Joule will then respond to your question
+   - You can also click one of Joule's suggested actions
 
 > **Note: Conversation Expiration**  
 > Your chat will automatically end after 8 hours of inactivity. To start a new chat, select the <kbd class="keyword key key">New Conversation</kbd> button in the notification you receive
 
 ![Joule Conversation Expiry Screen](https://help.sap.com/doc/3fdd7b321eb24d1b9d40605dce822e84/CLOUD/en-US/loioa22b3fb10f0242f8b86be0fe1467873f_LowRes.png)
 
-*Picture 2: Joule conversation expiration notification with button to start a new conversation*
+---
 
-# Configuring our Custom Domain for Joule
+## Configure Custom Domain for Joule
 
-Configure a custom domain to integrate Joule seamlessly into your company's digital environment.
+#### Difficulty Level: Intermediate
 
-## 1. Getting Started
+> ### **Important Note: Before You Start**  
+> Check you have these roles:
+> - Custom Domain Administrator
+> - Subaccount administrator
+> 
+> You need both roles to complete the setup.
+-----
+>
+> ### If you need to become a **Custom Domain Administrator:**
+>Follow these steps [found here](https://help.sap.com/docs/custom-domain/custom-domain-manager/initial-setup)
+---
+>
+> ### If you need to become a **Subaccount Administrator:** 
+> 1. Go to SAP BTP Cockpit → your subaccount  
+> 2. Open **Instances and Subscriptions** tab  
+> 3. Subscribe to **Custom Domain Manager**
 
-This procedure guides you through the prerequisites and planning steps to help you configure a custom domain to allow Joule to be served from your company's domain.
+>![SAP BTP Cockpit showing the Instances and Subscriptions tab where you subscribe to Custom Domain Manager](https://community.sap.com/legacyfs/online/storage/blog_attachments/2022/05/instances-subscriptions-2.png)
 
-### Subscribe to the Custom Domain Manager
+---
 
-To use the Custom Domain Manager:
+## Configure Custom Domain for Joule
 
-1. Go to your subaccount in the SAP BTP cockpit
-2. Open the **Instances and Subscriptions** tab  
-3. Subscribe to the Custom Domain Manager
+### Steps to configure
+1. Log in to Custom Domain Manager
+2. Follow the domain configuration steps
+3. Add your custom domain as a trusted domain in the Joule BTP account
 
-For setup details, see: Custom Domain Manager documentation - Initial Setup [MAKE THIS A HYPER LINK LATER!]
+**For more information:** [Manage Reserved and Custom Domains](https://help.sap.com/docs/custom-domain/custom-domain-manager/manage-reserved-and-custom-domains?version=Cloud)
 
-> **Note: Prerequisites**  
-> _You must be a_ **subaccount administrator** _in order to subscribe to the_ **Custom Domain Manager** _for the Joule BTP account._
-> _You must be a_ **Custom Domain Administrator** _to perform the following steps._
+---
+## Add Trusted Domain in SAP BTP
+1. Go to your subaccount → **Security Settings**
+2. Click **+ (Add)**
+3. Enter the host name (example: `https://store.example.com`)
+4. Click **Save**
 
-## 2. Configure a Custom Domain
+**Note:** Total length of all trusted domains cannot exceed 2048 characters
 
-1. Log in to the Custom Domain Manager with your credentials
-2. Follow the custom domain configuration procedure
-3. Add the custom domain as a trusted domain in the Joule BTP account
+**Related information:** [Configure Trusted Domains for Multi-environment Subaccounts](https://help.sap.com/docs/btp/sap-business-technology-platform/configure-trusted-domains-for-sap-authorization-and-trust-management-service?version=Cloud)
+---
 
-For configuration details, see: Manage Reserved and Custom Domains [MAKE THIS A HYPER LINK LATER!]
+## Integrate Joule into Applications Using Custom Domains
 
-## 3. Configure Trusted Domain in SAP BTP
+### Purpose
+Allow Joule to work securely with your applications that use custom domains.
 
-To add and configure a trusted domain:
+### Add Trusted Domain
+1. Go to SAP BTP Cockpit → your subaccount
+2. Select **Security** → **Trust Configuration**
+3. Click **+ Add**
+4. Enter your application domain (example: `https://app.company.com`)
+5. Click **Save**
 
-1. Go to your subaccount and choose **Security Settings**
-2. Choose **+ (Add)**
-3. Enter the host name for the trusted domain (example: `https://store.example.com`)
-4. Save your entries
+> **Note:** Changes take about 2 hours to activate.
 
-> **Note**  
-> _The total length of all trusted domains cannot exceed 2048 characters.._
+### Configure OpenID Settings
+1. Log in to SAP Cloud Identity Services admin console
+2. Go to **Applications** → select your Joule app
+3. Open **Trust** tab
+4. Under **SINGLE SIGN-ON**, select **OpenID Connect**
+5. Enter these settings:
+   - **Name**: Your choice
+   - **Redirect URIs**: Your application URLs (up to 20)
+6. Select grant types: **Authorization Code** and **Authorization Code with PKCE**
+7. Click **Save**
 
-For more information, see: Configure Trusted Domains for Multi-environment Subaccounts [MAKE THIS A HYPER LINK LATER!]
+---
 
-----
+## Using Joule with Microsoft 365 Copilot
 
-## 4. OpenID Configurations in the SAP Identity Authentication Tenant
+### How It Works
+Joule and Microsoft Copilot work together to answer questions using both SAP data and Microsoft 365 data.
 
-To configure OpenID for Joule authorization:
+### Example Use
+Ask Copilot: *"Show me Q4 sales figures and the related project plan in SharePoint"*
+- Copilot gets SAP sales data through Joule
+- Combines it with Microsoft project data
+- Gives you one complete answer
 
-1. Sign in to the SAP Cloud Identity Services administration console
-2. Under **Applications and Resources**, choose **Applications**
-3. Select or create the Joule application
-4. Choose the **Trust** tab
-5. Under **SINGLE SIGN-ON**, choose **OpenID Connect Configuration**
-6. Enter these communication settings:
+### Requirements
+- Joule license
+- Microsoft 365 Copilot license
+- IT administrator setup for integration
 
-   - **Name**: Provide a name of your choice
-   - **Redirect URIs**: Add redirection URIs (up to 20)
-   - **Front-Channel Logout URIs**: Optional (up to 20)
-   - **Back-Channel Logout URI**: Optional (up to 20)
+---
 
-7. **Optional**: Under **Identity Provider Certificate**, select certificate if needed
-8. Select these grant types:
-   - **Authorization Code**
-   - **Authorization Code / Enforce PKCE (S256)**
-9. Save your selection
+## Roles and Authorizations for Joule with Microsoft 365 Copilot in Microsoft Teams
 
-**Note:** Search for applications by name or create new ones if needed.
+### Purpose
+Control who can use Joule features in Microsoft Teams.
 
-For more information, see: OpenID Connect Application Configurations
+### Available Roles
+- **Joule User**: Can use Joule in Teams conversations
+- **Joule Administrator**: Manages Joule settings and permissions
 
-----
+### How to Assign Roles
+1. Contact your IT administrator
+2. Request the needed Joule role
+3. Administrator assigns role in your organization's user management system
 
-## Integrating Joule into Applications Using Custom Domains
+---
 
-### Configure the Trusted Domain in SAP BTP
+## Integrating Joule with Microsoft 365 Copilot
 
-To allow Joule to work with your custom domain:
+### Setup Process
+Your IT administrator needs to:
 
-1. Go to your subaccount and choose **Security Settings**
-2. Choose **+ (Add)**
-3. Enter the host name for the trusted domain (example: `https://store.example.com`)
-4. Save your entries
+1. **Enable Integration**
+   - Configure connection between Joule and Microsoft 365
+   - Set up secure data exchange
 
-**Prerequisites:** You need a subaccount administrator role
+2. **Test Connection**
+   - Verify Joule can access needed SAP data
+   - Ensure Copilot can call Joule services
 
-**Notes:**
-- The total length of all trusted domains cannot exceed 2048 characters
-- Include port numbers if needed (example: `https://axyz01.sap.test.cust:44380`)
-- Changes take approximately 2 hours to activate
+3. **Notify Users**
+   - Tell teams the integration is ready
+   - Provide usage examples and guidelines
 
-For more information, see: Configure Trusted Domains for Multi-environment Subaccounts
+---
 
+## Limitations for Joule with Microsoft 365 Copilot
 
+### What Works
+- Questions combining SAP and Microsoft data
+- Data from connected SAP systems
+- Microsoft 365 documents, emails, and chats
 
+### What Doesn't Work
+- Real-time SAP data (may have short delay)
+- Some complex SAP transaction codes
+- Data from non-connected SAP systems
+- Personal or private Microsoft data without permissions
 
+### Data Limits
+- Large data exports may be summarized
+- Historical data depends on system retention policies
+- Some sensitive data may be restricted
 
+---
 
+## Integrating Joule with SAP Systems
+
+### Overview
+Connect Joule to your SAP business systems to answer questions about your data.
+
+---
+
+## Run Booster for Joule Integration
+
+### What is a Booster?
+An automated tool that quickly sets up Joule for SAP S/4HANA Cloud.
+
+### Steps to Run Booster
+1. Go to SAP BTP Cockpit → your subaccount
+2. Find and open **Boosters**
+3. Search for **"Enable Joule in SAP S/4HANA Cloud"**
+4. Click **Start** on the booster
+5. Follow the step-by-step instructions
+6. The booster automatically configures everything needed
+
+### After Booster Completes
+- Your SAP S/4HANA Cloud system is ready for Joule
+- Users can start asking Joule questions about your business data
+- No manual configuration needed
+
+> **Recommendation:** Use the booster for fastest setup. Manual configuration is available but takes longer.
 
