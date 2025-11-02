@@ -66,7 +66,7 @@ Joule is a digital assistant that helps you work with your SAP applications usin
 
 >![SAP BTP Cockpit showing the Instances and Subscriptions tab where you subscribe to Custom Domain Manager](https://community.sap.com/legacyfs/online/storage/blog_attachments/2022/05/instances-subscriptions-2.png)
 
----
+------------------------------------------------
 
 ## Configure Custom Domain for Joule
 
@@ -134,105 +134,85 @@ Set up OpenID to authorize your custom domain for Joule.
 6. **Save Configuration**
    - Click "Save"
    - You'll see "Application [name] updated"
----
 
+------------------------------------------------------
+
+## Integrate Joule into Applications Using Custom Domains
+
+#### Difficulty: Beginner
+
+### Purpose
+Allow your application with a custom domain to work with Joule.
+
+### Before you start
+You need: **Subaccount administrator** role
+
+### Steps
+1. Go to your subaccount → "Security Settings"
+2. Click "+ (Add)"
+3. Enter your application's domain (example: "https://store.example.com")
+4. Click "Save"
+
+>### Important notes
+>- **Character limit:** All trusted domains combined cannot exceed 2048 characters
+>- **Port numbers:** Include them if needed (example: "https://axyz01.sap.test.cust:44380")
+>- **Activation time:** Changes take about 2 hours to take effect
+
+>**Note: Related information:** [Configure Trusted Domains for Multi-environment Subaccounts](https://help.sap.com/docs/btp/sap-business-technology-platform/configure-trusted-domains-for-sap-authorization-and-trust-management-service)
+------------------------------------
 ## Using Joule with Microsoft 365 Copilot
 
-### How It Works
-Joule and Microsoft Copilot work together to answer questions using both SAP data and Microsoft 365 data.
+### Difficulty: Intermediate
 
-### Example Use
-Ask Copilot: *"Show me Q4 sales figures and the related project plan in SharePoint"*
-- Copilot gets SAP sales data through Joule
-- Combines it with Microsoft project data
-- Gives you one complete answer
+## Purpose
+Ask questions that combine your SAP business data with Microsoft 365 information in one conversation.
 
-### Requirements
-- Joule license
-- Microsoft 365 Copilot license
-- IT administrator setup for integration
+## How It Works
+Joule works inside Microsoft 365 Copilot Business Chat as a custom agent. You can ask questions that combine SAP data (through Joule) and Microsoft 365 data.
 
----
+### Ways to Use Joule in Copilot
+- Type "@Joule" in your question
+- Choose Joule from the agent list
+
+### What You Can Do
+- Ask the same questions Joule answers in its web interface
+- Get answers formatted for Microsoft 365 Copilot
+
+### Current Limitations
+- Some content types don't display properly in Copilot
+- If content can't be shown, you'll be directed to use the Joule web client instead
+
+**Related information:** Limitations for Joule with Microsoft 365 Copilot
+
+## Important Notes
+
+
+> ### Caution: Setup Warning:
+> #### In the Joule setup booster:
+>
+> - Select "Microsoft 365 Copilot" in **Step 3** (select integration)
+> - Do **not** select it in **Step 4** (select capabilities)
+
+> ### Legal Considerations
+>
+> Microsoft 365 Copilot use follows Microsoft's terms and conditions. SAP doesn't control Microsoft's data processing or legal compliance. You are responsible for deciding if Microsoft 365 Copilot meets your legal requirements.
+> 
+> Joule will notify you when Step 4 becomes available.
+
+>### Related Information
+>- [Roles and Authorizations for Joule with Microsoft 365 Copilot/Microsoft Teams](https://help.sap.com/docs/joule/serviceguide/roles-and-authorizations-for-joule-with-microsoft-365-copilot-microsoft-teams?locale=en-US&state=PRODUCTION&version=CLOUD)
+>- [Integrating Joule with Microsoft 365 Copilot](https://help.sap.com/docs/joule/serviceguide/integrating-joule-with-microsoft-365-copilot?locale=en-US&state=PRODUCTION&version=CLOUD)
+>- [Limitations for Joule with Microsoft 365 Copilot](https://help.sap.com/docs/joule/serviceguide/limitations-for-joule-with-microsoft-365-copilot?locale=en-US&state=PRODUCTION&version=CLOUD)
+>- [Using Joule](https://help.sap.com/docs/joule/serviceguide/using-joule)
+>- [Security](https://help.sap.com/docs/joule/serviceguide/security)
+>- [Accessibility Features in Joule](https://help.sap.com/docs/joule/serviceguide/accessibility-features-in-joule)
+>- [Monitoring and Troubleshooting](https://help.sap.com/docs/joule/serviceguide/troubleshooting)
+>- [SAP Joule appInformation published on non-SAP site](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fappsource.microsoft.com%2Fen-us%2Fproduct%2Foffice%2Fwa200008645)
+
+-----------------------------
 
 ## Roles and Authorizations for Joule with Microsoft 365 Copilot in Microsoft Teams
 
-### Purpose
-Control who can use Joule features in Microsoft Teams.
+#### Difficulty: 
 
-### Available Roles
-- **Joule User**: Can use Joule in Teams conversations
-- **Joule Administrator**: Manages Joule settings and permissions
-
-### How to Assign Roles
-1. Contact your IT administrator
-2. Request the needed Joule role
-3. Administrator assigns role in your organization's user management system
-
----
-
-## Integrating Joule with Microsoft 365 Copilot
-
-### Setup Process
-Your IT administrator needs to:
-
-1. **Enable Integration**
-   - Configure connection between Joule and Microsoft 365
-   - Set up secure data exchange
-
-2. **Test Connection**
-   - Verify Joule can access needed SAP data
-   - Ensure Copilot can call Joule services
-
-3. **Notify Users**
-   - Tell teams the integration is ready
-   - Provide usage examples and guidelines
-
----
-
-## Limitations for Joule with Microsoft 365 Copilot
-
-### What Works
-- Questions combining SAP and Microsoft data
-- Data from connected SAP systems
-- Microsoft 365 documents, emails, and chats
-
-### What Doesn't Work
-- Real-time SAP data (may have short delay)
-- Some complex SAP transaction codes
-- Data from non-connected SAP systems
-- Personal or private Microsoft data without permissions
-
-### Data Limits
-- Large data exports may be summarized
-- Historical data depends on system retention policies
-- Some sensitive data may be restricted
-
----
-
-## Integrating Joule with SAP Systems
-
-### Overview
-Connect Joule to your SAP business systems to answer questions about your data.
-
----
-
-## Run Booster for Joule Integration
-
-### What is a Booster?
-An automated tool that quickly sets up Joule for SAP S/4HANA Cloud.
-
-### Steps to Run Booster
-1. Go to SAP BTP Cockpit → your subaccount
-2. Find and open **Boosters**
-3. Search for **"Enable Joule in SAP S/4HANA Cloud"**
-4. Click **Start** on the booster
-5. Follow the step-by-step instructions
-6. The booster automatically configures everything needed
-
-### After Booster Completes
-- Your SAP S/4HANA Cloud system is ready for Joule
-- Users can start asking Joule questions about your business data
-- No manual configuration needed
-
-> **Recommendation:** Use the booster for fastest setup. Manual configuration is available but takes longer.
 
