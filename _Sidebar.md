@@ -1,8 +1,16 @@
 # Table of contents
 
 ## SAP users
+* [Using Joule](/fraukebecker/tcloc-team-navigators/wiki/Using-Joule)
 
 ## Tenant administrators
--[Joule Admin Center](/fraukebecker/tcloc-team-navigators/wiki/Joule-Admin-Center)<br>-[Accessing the Joule Admin Center](/fraukebecker/tcloc-team-navigators/wiki/Accessing-the-Joule-Admin-Center)<br>-[Managing the destination mapping](/fraukebecker/tcloc-team-navigators/wiki/Managing-the-destination-mapping)<br>-[Resetting to default mapping](/fraukebecker/tcloc-team-navigators/wiki/Resetting-the-default-setting)
+* [Joule Admin Center](/fraukebecker/tcloc-team-navigators/wiki/Joule-Admin-Center)<br>
+* [Accessing the Joule Admin Center](/fraukebecker/tcloc-team-navigators/wiki/Accessing-the-Joule-Admin-Center)<br>
+* [Managing the destination mapping](/fraukebecker/tcloc-team-navigators/wiki/Managing-the-destination-mapping)<br>
+* [Resetting to default mapping](/fraukebecker/tcloc-team-navigators/wiki/Resetting-the-default-setting)
 
 ## SAP consultants
+* [Enable SAP Joule for Consultants in your SAP BTP Account](/fraukebecker/tcloc-team-navigators/wiki/Enable-SAP-Joule-for-Consultants-in-your-SAP-BTP-Account)
+
+## SAP administrators
+* [Configure Trusted Domains in Identity Authentication](/fraukebecker/tcloc-team-navigators/wiki/Configure-Trusted-Domains-in-Identity-Authentication)
