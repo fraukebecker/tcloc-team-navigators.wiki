@@ -1,3 +1,14 @@
+## What is SAP Joule for Consultants
+
+It is a ***cloud (SaaS) application*** built on the SAP Business Technology Platform (BTP). After completing the commercial agreements, an entitlement for SAP Joule for Consultants is added to your BTP global account. This allows you to set up and use the service.
+
+A **global account** in SAP BTP is the main account that represents the agreement between you (the customer or partner) and SAP. It is used to manage subaccounts, users, entitlements, and quotas.
+
+***If you already have a BTP global account***, you can go ahead and set up SAP Joule for Consultants in the assigned subaccount.
+
+***If you do not have a global account yet***, please ***follow the steps below*** to create one before setting up the service.
+
+
 ## To create a BTP Global Account, follow these simple steps:
 
 1. Your company’s IT Contact will receive a welcome email from SAP ([no.reply.provisioning@sap.com](mailto:no.reply.provisioning@sap.com)).
