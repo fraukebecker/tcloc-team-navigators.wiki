@@ -3,8 +3,8 @@ With your tenant administrator credentials, you can access the Joule Admin Cente
 
 ## Prerequisites
 
-**Roles**: SAP administrator, customer tenant administrator<br>
-**Rights**:`tenant_admin`
+* **Roles**: SAP administrator, customer tenant administrator<br>
+* **Rights**:`tenant_admin`
 
 ## Steps
 1. Expand the Joule tenant subscription **das-application**.<br>
