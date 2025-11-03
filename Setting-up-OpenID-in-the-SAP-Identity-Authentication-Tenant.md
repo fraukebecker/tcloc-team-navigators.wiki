@@ -5,6 +5,7 @@
 This section 
 
 ## Prerequisites
+Required role:
 
 # Setting up OpenID
 ## Steps
@@ -12,8 +13,11 @@ This section
 2. Under Applications and Resources, choose the Applications tile.
 3. Choose the application that you want to edit.
 
-   ### <img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/information.svg" /> Note
-   Type the name of the application in the search field to filter the list items, or choose the application from the list on the left. Specify the application name for Joule.
+> [!NOTE]
+> Type the name of the application in the search field to filter the list items, or choose the application from the list on the left. Specify the application name for Joule.
+
+<!--   ### <img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/information.svg" /> Note
+   Type the name of the application in the search field to filter the list items, or choose the application from the list on the left. Specify the application name for Joule. -->
 
    If you don’t have a created application in your list, you can create one. For more information, see [Create a New Application](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/create-new-application?version=Cloud).
 
@@ -32,8 +36,11 @@ This section
 
 7. Optional: (If you added second signing certificate in tenant settings) Under Identity Provider Certificate, choose the certificate to be used.
 
-   ### <img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/information.svg" /> Note
-   When you update the default identity provider certificate to replace the old one, you should delete the old certificate.
+> [!NOTE]
+> When you update the default identity provider certificate to replace the old one, you should delete the old certificate.
+
+  <!--  ### <img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/information.svg" /> Note
+   When you update the default identity provider certificate to replace the old one, you should delete the old certificate.-->
 
 8. Select the following Grant Types:
 
