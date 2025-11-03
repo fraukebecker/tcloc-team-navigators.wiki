@@ -19,9 +19,9 @@ To use the custom URL to access Joule, you will need to set up the custom domain
 
 _For more information, see [Setting Up Trusted Domains in Identity Authentication](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication)_
 
-## Previous
+### Previous
 * [Before you begin](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Before-you-begin)
 
-## Next
-* Setting up Trusted Domains in SAP BTP
-* Setting up OpenID in the SAP Identity Authentication Tenant
+### Next
+* [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)
+* [Setting up OpenID in the SAP Identity Authentication Tenant](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-OpenID-in-the-SAP-Identity-Authentication-Tenant)
