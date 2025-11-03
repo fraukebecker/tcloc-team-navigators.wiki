@@ -23,3 +23,9 @@ For more information on creating and managing custom domains, see:
 
 * [Configuring Custom Domains](https://help.sap.com/docs/custom-domain/custom-domain-manager/configuring-custom-domains?locale=en-US&q=custom+domain+administrator)
 * [Manage Reserved and Custom Domains](https://help.sap.com/docs/custom-domain/custom-domain-manager/manage-reserved-and-custom-domains?version=Cloud)
+
+### Next
+
+* [Setting up Custom Domains for Joule]()
+* [Setting up Trusted Domains in SAP BTP]()
+* [Setting up OpenID in the SAP Identity Authentication Tenant]()
