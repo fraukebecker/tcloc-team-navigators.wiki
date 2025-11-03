@@ -19,7 +19,7 @@ _For more information, see the BTP [Configure Trusted Domains for Multi-environm
 
 ## Previous
 * [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Before-you-begin)
-* [Setting Up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)
+* [Setting up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)
 
 ## Next
 * [Setting up OpenID in the SAP Identity Authentication Tenant]() 
