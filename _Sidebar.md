@@ -13,12 +13,12 @@
 * [Enable SAP Joule for Consultants in your SAP BTP Account](/fraukebecker/tcloc-team-navigators/wiki/Enable-SAP-Joule-for-Consultants-in-your-SAP-BTP-Account)
 
 ## SAP administrators
-* [Setting up Trusted Domains in Identity Authentication](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication)
 * [Setting up Custom Domains for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule)<br>
   * [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Before-you-begin)<br>
   * [Setting up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)<br>
   * [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)<br>
   * [Setting up OpenID in the SAP Identity Authentication Tenant](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-OpenID-in-the-SAP-Identity-Authentication-Tenant)
-
+* [Setting up Trusted Domains in Identity Authentication](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication)<br>
+* [Unsubscribing from Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Unsubscribing-from-Joule)
 
 
