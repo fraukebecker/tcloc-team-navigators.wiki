@@ -19,6 +19,11 @@
   * [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)<br>
   * [Setting up OpenID in the SAP Identity Authentication Tenant](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-OpenID-in-the-SAP-Identity-Authentication-Tenant)
 * [Setting up Trusted Domains in Identity Authentication](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication)<br>
+  * [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication#before-you-begin)<br>
+  * [Setting up a Trusted Domain](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication#setting-up-a-trusted-domain)<br>
 * [Unsubscribing from Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Unsubscribing-from-Joule)
+  * [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Unsubscribing-from-Joule#before-you-begin)<br>
+  * [Deleting your Joule subscription](/fraukebecker/tcloc-team-navigators/wiki/Unsubscribing-from-Joule#deleting-your-joule-subscription)<br>
+
 
 
