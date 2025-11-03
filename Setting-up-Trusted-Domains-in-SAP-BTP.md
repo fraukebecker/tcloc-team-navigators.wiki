@@ -6,7 +6,7 @@ This section explains how to add, configure and save a newly created trusted dom
 
 ## Prerequisites
 
-# Setting up Trusted Domains in SAP BTP
+# Setting up a Trusted Domain
 
 ## Steps
 1. Go to your subaccount and choose Security Settings.
