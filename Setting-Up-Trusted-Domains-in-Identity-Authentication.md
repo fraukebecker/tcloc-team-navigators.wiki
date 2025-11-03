@@ -19,11 +19,12 @@ _For more information on how to assign administrator roles, see [Edit Administra
 2. Under Applications and Resources, choose the Tenant Settings tile.
 
    At the top of the page, you can view the administrative and license relevant information of the tenant.
+
    _[add screenshot showing admin and licence-relevant information]_
 3. Under Customization, choose the Trusted Domains list item.
 
    _[add screenshot showing Trusted Domains item in Customization list]_
-4. Press the + Add button.
+4. Press the + (Add) button.
 5. Type the URL of the trusted host in the field.
 
    You can type either the full name of the host or you can use the wild card * function.
