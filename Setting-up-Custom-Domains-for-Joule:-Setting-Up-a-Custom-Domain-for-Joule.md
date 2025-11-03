@@ -14,8 +14,11 @@ _For more information, see [Setting up Custom Domains for Joule: Before you begi
 1. Log on to the Custom Domain Manager by entering your credentials.
 2. Follow the procedure to [set up a custom domain](https://help.sap.com/docs/custom-domain/custom-domain-manager/configuring-custom-domains?locale=en-US&q=custom+domain+administrator).
 
-### <img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/information.svg" /> Note
-To use the custom URL to access Joule, you will need to set up the custom domain as a trusted domain in the Joule BTP account.
+> [!NOTE]
+> To use the custom URL to access Joule, you will need to set up the custom domain as a trusted domain in the Joule BTP account.
+
+<!-- ### <img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/information.svg" /> Note
+To use the custom URL to access Joule, you will need to set up the custom domain as a trusted domain in the Joule BTP account. -->
 
 _For more information, see [Setting Up Trusted Domains in Identity Authentication](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication)_ <!-- Could be moved to a section "Related information" -->
 
