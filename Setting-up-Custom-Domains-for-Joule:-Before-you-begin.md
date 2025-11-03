@@ -26,6 +26,6 @@ For more information on creating and managing custom domains, see:
 
 ### Next
 
-* [Setting up Custom Domains for Joule]()
+* [Setting up a Custom Domain for Joule]()
 * [Setting up Trusted Domains in SAP BTP]()
 * [Setting up OpenID in the SAP Identity Authentication Tenant]()
