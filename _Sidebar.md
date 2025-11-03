@@ -11,7 +11,6 @@
 
 ## SAP consultants
 * [Enable SAP Joule for Consultants in your SAP BTP Account](/fraukebecker/tcloc-team-navigators/wiki/Enable-SAP-Joule-for-Consultants-in-your-SAP-BTP-Account)
-
 ## SAP administrators
 * [Configure Trusted Domains in Identity Authentication](/fraukebecker/tcloc-team-navigators/wiki/Configure-Trusted-Domains-in-Identity-Authentication)
 
