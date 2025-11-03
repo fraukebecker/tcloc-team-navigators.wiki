@@ -5,8 +5,6 @@
 ## Summary
 This section contains instructions for how to unsubscribe from Joule. 
 
-## Prerequisites
-
 You can manage your subscriptions efficiently and free up resources by deleting a Joule subscription and service instance if you no longer need them.
 
 ### <img width="40" height="25" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/information.svg" /> Note
@@ -19,17 +17,25 @@ When you unsubscribe from Joule:
 3. You will be unsubscribed from all services that are part of Joule setup.
 4. You will not be able to access your assistant or the chat data.
 
+## Prerequisites
+Role: TBC
+
+
 # Deleting your Joule subscription
 
 ## Steps
 
 1. Open the [Cockpit](https://account.hana.ondemand.com/cockpit/#/home/allaccounts) of your subaccount.
 2. Open your Subaccount tile. In the navigation pane on the left, click Instances and Subscriptions. 
+
+   _[add screenshot showing left navigation pane with Instances and Subscriptions highlighted]_
 3. Under the Subscriptions tab, find the application Joule. 
-4. Under the actions menu (<img width="20" height="10" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/actions.svg" />) on the right, click Delete.
 
+   _[add screenshot showing main screen with Joule highlighted under Applications subheading on Subscriptions tab]_
+4. Under the actions menu (<img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/actions.svg" />) on the right, click Delete.
 
-_[screenshot showing 1) left navigation pane with Instances and Subscriptions highlighted, 2) main screen with Joule highlighted under Applications subheading on Subscriptions tab, and 3) dropdown from actions menu with Delete action highlighted]_
+   _[add screenshot showing dropdown from actions menu with Delete action highlighted]_
+
 
 ## Result
 The subscription is deleted.
