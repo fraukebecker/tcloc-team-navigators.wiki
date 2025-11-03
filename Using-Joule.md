@@ -4,7 +4,7 @@
 # Joule Documentation
 
 ## Table of Contents
-- [Using SAP Joule](#using-sap-joule)
+- [Using SAP Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule)
   - [Configure Custom Domain for Joule](#configure-custom-domain-for-joule)
   - [Integrate Joule into Applications Using Custom Domains](#integrate-joule-into-applications-using-custom-domains)
 - [Using Joule with Microsoft 365 Copilot](#using-joule-with-microsoft-365-copilot)
@@ -41,7 +41,11 @@ Joule is a digital assistant that helps you work with your SAP applications usin
 
 ![Joule Conversation Expiry Screen](https://help.sap.com/doc/3fdd7b321eb24d1b9d40605dce822e84/CLOUD/en-US/loioa22b3fb10f0242f8b86be0fe1467873f_LowRes.png)
 
----
+
+
+
+
+------------------------------------------------
 
 ## Configure Custom Domain for Joule
 
@@ -53,24 +57,11 @@ Joule is a digital assistant that helps you work with your SAP applications usin
 > - Subaccount administrator
 > 
 > You need both roles to complete the setup.
------
->
-> ### If you need to become a **Custom Domain Administrator:**
->Follow these steps [found here](https://help.sap.com/docs/custom-domain/custom-domain-manager/initial-setup)
+
 ---
->
-> ### If you need to become a **Subaccount Administrator:** 
-> 1. Go to SAP BTP Cockpit → your subaccount  
-> 2. Open **Instances and Subscriptions** tab  
-> 3. Subscribe to **Custom Domain Manager**
 
->![SAP BTP Cockpit showing the Instances and Subscriptions tab where you subscribe to Custom Domain Manager](https://community.sap.com/legacyfs/online/storage/blog_attachments/2022/05/instances-subscriptions-2.png)
 
-------------------------------------------------
-
-## Configure Custom Domain for Joule
-
-### Steps to configure
+### Steps to configure a custom domain for Joule
 1. Log in to Custom Domain Manager
 2. Follow the domain configuration steps
 3. Add your custom domain as a trusted domain in the Joule BTP account
@@ -78,6 +69,21 @@ Joule is a digital assistant that helps you work with your SAP applications usin
 >_**For more information:** [Manage Reserved and Custom Domains](https://help.sap.com/docs/custom-domain/custom-domain-manager/manage-reserved-and-custom-domains?version=Cloud)_
 
 ---
+
+
+### If you need to become a **Custom Domain Administrator:**
+Follow these steps [found here](https://help.sap.com/docs/custom-domain/custom-domain-manager/initial-setup)
+
+
+
+ ### If you need to become a **Subaccount Administrator:** 
+ 1. Go to SAP BTP Cockpit → your subaccount  
+ 2. Open **Instances and Subscriptions** tab  
+ 3. Subscribe to **Custom Domain Manager**
+
+>![SAP BTP Cockpit showing the Instances and Subscriptions tab where you subscribe to Custom Domain Manager](https://community.sap.com/legacyfs/online/storage/blog_attachments/2022/05/instances-subscriptions-2.png)
+---
+
 ## Add Trusted Domain in SAP BTP
 
 1. Go to your subaccount → **Security Settings**
@@ -134,6 +140,9 @@ Set up OpenID to authorize your custom domain for Joule.
 6. **Save Configuration**
    - Click "Save"
    - You'll see "Application [name] updated"
+
+
+
 
 ------------------------------------------------------
 
