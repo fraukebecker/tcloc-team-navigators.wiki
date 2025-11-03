@@ -30,12 +30,15 @@ _For more information on how to assign administrator roles, see [Edit Administra
 
    _For more information on using wildcards, see [Search Operators and Wildcards for Global Searches](https://help.sap.com/doc/700f9a7e52c7497cad37f7c46023b7ff/3.0.11.0/en-US/c32be8661de14b5f8fc0d30c8736a75b.html)._
 
-  ### <img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/caution.svg" /> Caution
-    Be careful when using the wild card * function. Make sure that you trust the domain when you use it.
+> [!CAUTION]
+> Be careful when using the wild card * function. Make sure that you trust the domain when you use it.
 
-    Examples:
-       mycompany.ondemand.com 
-       *.example.com
+  <!-- ### <img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/caution.svg" /> Caution 
+Be careful when using the wild card * function. Make sure that you trust the domain when you use it.
+
+Examples:
+mycompany.ondemand.com
+*.example.com -->
 
 6. Save your changes.
 
