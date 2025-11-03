@@ -20,10 +20,14 @@ _For more information on how to assign administrator roles, see [Edit Administra
 
    At the top of the page, you can view the administrative and license relevant information of the tenant.
 
-   _[add screenshot showing admin and licence-relevant information]_
+   <img width="800" height="360" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/Trust_config.jpg" /> 
+
+   _[placeholder for screenshot showing admin and licence-relevant information]_
 3. Under Customization, choose the Trusted Domains list item.
 
-   _[add screenshot showing Trusted Domains item in Customization list]_
+   <img width="800" height="360" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/Trust_config.jpg" />
+
+   _[placeholder for screenshot showing Trusted Domains item in Customization list]_
 4. Press the + (Add) button.
 5. Type the URL of the trusted host in the field.
 
@@ -46,4 +50,6 @@ mycompany.ondemand.com
 ## Result
 If the operation is successful, the system displays the message **Trusted Domains updated**.
 
-_[add screenshot showing Trusted Domains item in Customization list]_
+ <img width="800" height="360" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/Trust_config.jpg" />
+
+_[placeholder for screenshot showing Trusted Domains updated message]_
