@@ -1,4 +1,6 @@
-***
+
+<img width="532" height="306" alt="image" src="https://github.com/user-attachments/assets/ed7d5cd2-8bd0-447b-850c-55dd7f2a171b" />
+
 ### How to Enable SAP Joule for Consultants
 
 1. Go to the ***BTP Cockpit*** with your web browser.  
@@ -27,7 +29,4 @@
 18. ***Log in*** with your IAS credentials.  
 19. If you see “***The service is up and running***,” add “***/joule***” at the end of your browser’s URL and press Enter. The Joule UI should appear.
 
-***
-
-#### Note
-If you have any problems setting up or using Joule for Consultants, please use the Monitoring and Troubleshooting guide for help.
+https://www.youtube.com/watch?v=EsONzsrSFQI
