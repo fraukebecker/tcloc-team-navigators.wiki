@@ -10,6 +10,9 @@ A **global account** in SAP BTP is the main account that represents the agreemen
 
 ## To create a BTP Global Account, follow these simple steps:
 
+<img width="1570" height="502" alt="image" src="https://github.com/user-attachments/assets/c5a9d47a-7b33-4be1-b4f0-c277284e35fa" />
+
+
 1. Your company’s IT Contact will receive a welcome email from SAP ([no.reply.provisioning@sap.com](mailto:no.reply.provisioning@sap.com)).
 2. Look for a second email that includes your login details and an S-user ID.
 3. Use the link in the email or go to the SAP BTP Cockpit Home directly: https://account.hana.ondemand.com/#/home/welcome.
