@@ -1,6 +1,6 @@
 ## Summary
 
-This section explains what you need to set up a Custom Domain for Joule. 
+This section contains a step-by-step guide for how to set up a Custom Domain for Joule. 
 
 Make sure that you have the following authorizations/roles and subscriptions. 
 
@@ -18,13 +18,15 @@ To find out if you are subscribed to the **Custom Domain Manager**, check your S
 
 _[placeholder screenshot of SAP BTP cockpit highlighting Custom Domain Manager on Subscriptions tab in Instances and Supscriptions section of subaccount]_
 
+### Next: 
+* [Setting up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)<br>
+* [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)<br>
+* [Setting up OpenID in the SAP Identity Authentication Tenant](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-OpenID-in-the-SAP-Identity-Authentication-Tenant)
+
+
 ### Related information:
 
 * [Setting up the Custom Domain Manager](https://help.sap.com/docs/custom-domain/custom-domain-manager/initial-setup?version=Cloud)
 * [Setting up Custom Domains](https://help.sap.com/docs/custom-domain/custom-domain-manager/configuring-custom-domains?locale=en-US&q=custom+domain+administrator)
 * [Managing Reserved and Custom Domains](https://help.sap.com/docs/custom-domain/custom-domain-manager/manage-reserved-and-custom-domains?version=Cloud)
 
-### Next: 
-* [Setting up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)<br>
-* [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)<br>
-* [Setting up OpenID in the SAP Identity Authentication Tenant](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-OpenID-in-the-SAP-Identity-Authentication-Tenant)
