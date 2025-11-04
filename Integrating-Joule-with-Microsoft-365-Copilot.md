@@ -60,5 +60,8 @@ This process connects your SAP Joule AI assistant with Microsoft 365 Copilot, al
 
 ---
 ### Related information:
+- [Using Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-Joule-with-Microsoft-365-Copilot)
+- [Roles and Authorizations for Joule with Microsoft 365 Copilot in Microsoft Teams](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Roles-and-Authorizations-for-Joule-with-Microsoft-365-Copilot-in-Microsoft-Teams)
+- [Limitations for Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Limitations-for-Joule-with-Microsoft-365-Copilot)
 - [Configuring SAP Cloud Identity Services and Microsoft Entra ID for Joule](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fcommunity.sap.com%2Ft5%2Ftechnology-blog-posts-by-sap%2Fconfiguring-sap-cloud-identity-services-and-microsoft-entra-id-for-joule%2Fba-p%2F14105743)
 - [Getting Started with Microsoft 365 Copilot](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Fcopilot%2Fmicrosoft-365%2Fmicrosoft-365-copilot-setup)
