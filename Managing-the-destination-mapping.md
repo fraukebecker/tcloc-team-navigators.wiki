@@ -5,7 +5,7 @@ Updates are reflected in Joule conversations that are started after the updates,
 
 ## Prerequisites
 
-* **Roles**: SAP administrator, customer tenant administrator<br>
+* **Target users**: SAP administrator, customer tenant administrator<br>
 * **Rights**:`tenant_admin`
 * The SAP solution that is integrated with Joule allows customization of the destination mapping.
 
