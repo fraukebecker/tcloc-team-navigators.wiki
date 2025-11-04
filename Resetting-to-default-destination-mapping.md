@@ -1,3 +1,5 @@
+_Target users: Tenant administrators_
+
 ## Summary
 Tenant administrators can reset to the **Default Destination**, if required, which maps the **System Alias** to the **Default Destination** that is provided from SAP. The **Custom Destination** mapping gets cleared.
 
@@ -17,3 +19,9 @@ The **Custom Destination** cell gets cleared and the destination mapping is rese
 
 ## Example
 ![Reset to default destination](https://github.com/fraukebecker/tcloc-team-navigators/blob/main/BTP_Joule_system_alias.png)
+
+---
+### Related information:
+* [Joule Admin Center](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Joule-Admin-Center)
+* [Accessing the Joule Admin Center](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Accessing-the-Joule-Admin-Center)
+* [Resetting to default destination mapping](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Resetting-to-default-destination-mapping)
