@@ -2,11 +2,6 @@
 
 ## SAP users
 - [Using SAP Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule)
-  - [Configuring Custom Domain for Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Configure-Custom-Domain-for-Joule)
-  - [Configuring OpenID Settings](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Configure-OpenID-Settings)
-  - [Adding Trusted Domain in SAP BTP
-](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Add-Trusted-Domain-in-SAP-BTP)
-  - [Integrating Joule into Applications Using Custom Domains](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Integrate-Joule-into-Applications-Using-Custom-Domains)
 - [Using Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-Joule-with-Microsoft-365-Copilot)
   - [Roles and Authorizations for Joule with Microsoft 365 Copilot in Microsoft Teams](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Roles-and-Authorizations-for-Joule-with-Microsoft-365-Copilot-in-Microsoft-Teams)
   - [Integrating Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Integrating-Joule-with-Microsoft-365-Copilot)
