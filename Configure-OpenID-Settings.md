@@ -1,8 +1,8 @@
 
 ## Configure OpenID Settings
 
-### Purpose
-Set up OpenID to authorize your custom domain for Joule.
+### Overview
+This step lets you set up secure login for your custom Joule domain using your company's identity system. You do this to ensure only authorized users can access Joule while maintaining single sign-on across your applications.
 
 ### Steps
 1. **Log in to SAP Cloud Identity Services**
