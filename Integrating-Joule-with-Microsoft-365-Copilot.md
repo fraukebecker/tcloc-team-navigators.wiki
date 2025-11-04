@@ -3,8 +3,8 @@
 
 #### Difficulty: Expert
 
-### Purpose
-Connect SAP Joule with Microsoft 365 Copilot to ask questions that combine your SAP business data and Microsoft 365 information in one place.
+### Overview
+This process connects your SAP Joule AI assistant with Microsoft 365 Copilot, allowing users to ask questions that combine data from both systems. This provides employees with a single place to get answers using both SAP business information and Microsoft 365 documents.
 
 > ### Before You Start
 
