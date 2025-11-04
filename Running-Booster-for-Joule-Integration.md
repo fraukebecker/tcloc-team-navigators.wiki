@@ -1,5 +1,5 @@
 
-## Run the Joule Setup Booster
+## Running the Joule Setup Booster
 
 #### Difficulty: Medium
 
