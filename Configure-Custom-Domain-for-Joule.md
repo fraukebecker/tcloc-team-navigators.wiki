@@ -23,7 +23,7 @@ This process lets you use your company's own web address to access Joule instead
 
 ---
 
-> ### Note: If you need to become a **Custom Domain Administrator:**
+> **Note:** If you need to become a **Custom Domain Administrator:**
 > Follow these steps found here: [Custom Domain Manager Setup Guide](https://help.sap.com/docs/custom-domain/custom-domain-manager/initial-setup)
 
 
