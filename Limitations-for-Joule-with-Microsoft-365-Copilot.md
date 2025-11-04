@@ -3,8 +3,8 @@
 
 #### Difficulty: Beginner
 
-### Purpose
-Understand what content and features work differently when using Joule inside Microsoft 365 Copilot. You may be directed to the Joule web client for certain types of content.
+### Overview 
+This section explains what types of content may not display fully when using Joule through Microsoft 365 Copilot. It helps you understand when you will need to switch to the Joule web client to see complete information.
 
 ### Current Limitations
 
