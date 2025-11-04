@@ -14,18 +14,19 @@ Make sure that you have the following authorizations/roles and subscriptions.
 | Custom Domain Manager | Subscription | To use the Custom Domain Manager |
 
 
-### Checking your subscription to the Custom Domain Manager
+> [!NOTE]
+> **Checking your subscription to the Custom Domain Manager:**\
+> To find out if you are subscribed to the **Custom Domain Manager**, go to the _Instances and Subscriptions_ section in the relevant subaccount in your SAP BTP cockpit and check under the Subscriptions tab:
+>
+> <img width="800" height="120" alt="image" src="/fraukebecker/tcloc-team-navigators/blob/main/SC%20Custom%20Domain%20Manager.png" />
 
-To find out if you are subscribed to the **Custom Domain Manager**, go to the _Instances and Subscriptions_ section in the relevant subaccount in your SAP BTP cockpit and check under the Subscriptions tab.
-
-_[placeholder screenshot of SAP BTP cockpit highlighting Custom Domain Manager on Subscriptions tab in Instances and Supscriptions section of subaccount]_
-
+---
 ### Next: 
 * [Setting up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)<br>
 * [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)<br>
 * [Setting up OpenID in the SAP Identity Authentication Tenant](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-OpenID-in-the-SAP-Identity-Authentication-Tenant)
 
-
+---
 ### Related information:
 
 * [Setting up the Custom Domain Manager](https://help.sap.com/docs/custom-domain/custom-domain-manager/initial-setup?version=Cloud)
