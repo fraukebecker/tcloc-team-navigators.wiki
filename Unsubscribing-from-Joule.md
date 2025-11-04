@@ -33,14 +33,14 @@ Role: TBC
 
     <img width="800" height="400" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20Joule%20on%20Subscriptions%20tab.png" />
 
-5. Under the actions menu (<img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/actions.svg" />) on the right, click Delete.
+5. Under the actions menu (<img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/actions.svg" />) to the right, click `Delete`.
 
     <img width="800" height="400" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20delete%20action.png" />
 
 ## Result
 The subscription is deleted.
 
-_[screenshot showing left navigation pane with Instances and Subscriptions highlighted, main screen showing that Joule is no longer listed under Applications subheading on Subscriptions tab]_
+<img width="800" height="400" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20Joule%20deleted.png" />
 
 ### Related information
 * [Joule Onboarding Guide](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Joule-Onboarding-Guide)
