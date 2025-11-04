@@ -30,16 +30,3 @@ Follow these steps [found here](https://help.sap.com/docs/custom-domain/custom-d
  3. Subscribe to **Custom Domain Manager**
 
 >![SAP BTP Cockpit showing the Instances and Subscriptions tab where you subscribe to Custom Domain Manager](https://community.sap.com/legacyfs/online/storage/blog_attachments/2022/05/instances-subscriptions-2.png)
----
-
-## Add Trusted Domain in SAP BTP
-
-1. Go to your subaccount → **Security Settings**
-2. Click **+ (Add)**
-3. Enter the host name (example: `https://store.example.com`)
-4. Click **Save**
-
->**Note:** Total length of all trusted domains cannot exceed 2048 characters
->
->**Related information:** [Configure Trusted Domains for Multi-environment Subaccounts](https://help.sap.com/docs/btp/sap-business-technology-platform/configure-trusted-domains-for-sap-authorization-and-trust-management-service?version=Cloud)
----
