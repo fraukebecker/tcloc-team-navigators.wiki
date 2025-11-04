@@ -1,7 +1,11 @@
 # Table of contents
 
 ## SAP users
-- [Using SAP Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule)<br>
+- [Using SAP Joule](/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule)<br>
+- Using the Joule Web Client
+  - Opening the Web Client
+  - Chatting with your Assistant
+  - Adding,deleting and renaming Conversations
 - [Using Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-Joule-with-Microsoft-365-Copilot)<br>
   - [Roles and Authorizations for Joule with Microsoft 365 Copilot in Microsoft Teams](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Roles-and-Authorizations-for-Joule-with-Microsoft-365-Copilot-in-Microsoft-Teams)<br>
   - [Integrating Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Integrating-Joule-with-Microsoft-365-Copilot)<br>
