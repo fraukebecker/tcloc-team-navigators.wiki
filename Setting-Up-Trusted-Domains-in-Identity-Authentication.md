@@ -1,4 +1,4 @@
-# Before you begin 
+# Setting up Trusted DOmains in Identity Authentication
 _Target users: SAP administrator_
 
 ## Summary
@@ -11,7 +11,8 @@ Required role: Manage Tenant Configuration
 _For more information on how to assign administrator roles, see [Edit Administrator Authorizations]( https://help.sap.com/docs/identity-authentication/identity-authentication/edit-administrator-authorizations?version=Cloud)_
 
 
-# Setting up a Trusted Domain
+## Steps
+
 1. Sign in to the administration console for SAP Cloud Identity Services.
 2. Under Applications and Resources, choose the Tenant Settings tile.
 
@@ -43,5 +44,6 @@ If the operation is successful, the system displays the message **Trusted Domain
 
  <img width="800" height="100" alt="image" src="/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20Trusted%20Domains%20Updated.png" />
 
+---
 ### Related information:
 * [Setting up Custom Domains for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule)
