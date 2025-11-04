@@ -42,6 +42,6 @@ The subscription is deleted.
 
 <img width="800" height="400" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20Joule%20deleted.png" />
 
-### Related information
+### Related information:
 * [Joule Onboarding Guide](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Joule-Onboarding-Guide)
 * [Running the Joule booster](/fraukebecker/tcloc-team-navigators/wiki/Run-Booster-for-Joule-Integration)
