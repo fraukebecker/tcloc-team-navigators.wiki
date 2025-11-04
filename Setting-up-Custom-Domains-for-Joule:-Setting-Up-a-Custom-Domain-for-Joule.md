@@ -1,4 +1,4 @@
-**Target user: SAP administrator**
+_Target user: SAP administrator_
 
 ## Summary
 This section explains how to set up a Custom Domain for Joule so that you can use your company's own web address instead of a standard SAP URL. You would do this to maintain your organization's branding and provide a consistent web address for users.
