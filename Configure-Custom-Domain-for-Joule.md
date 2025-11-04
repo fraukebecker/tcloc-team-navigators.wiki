@@ -1,6 +1,3 @@
-# WORK IN PROGRESS
-
-
 ## Configure Custom Domain for Joule
 
 #### Difficulty Level: Intermediate
