@@ -14,5 +14,7 @@ In practice, this means every question you ask Joule via Copilot or Teams is pro
 
 > **Important:** There are no additional roles to be maintained for this integration. Your existing permissions are used.
 
-### Data and Security
-For detailed information on data, privacy, and security for Microsoft 365 Copilot, see: [Data, Privacy, and Security for Microsoft 365 Copilot](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Fcopilot%2Fmicrosoft-365%2Fmicrosoft-365-copilot-privacy)
+---
+
+> ### Data and Security
+> For detailed information on data, privacy, and security for Microsoft 365 Copilot, see: [Data, Privacy, and Security for Microsoft 365 Copilot](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Fcopilot%2Fmicrosoft-365%2Fmicrosoft-365-copilot-privacy)
