@@ -1,35 +1,30 @@
 # Table of contents
 
 ## SAP users
-- [Using SAP Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule)
-- [Using Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-Joule-with-Microsoft-365-Copilot)
-  - [Roles and Authorizations for Joule with Microsoft 365 Copilot in Microsoft Teams](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Roles-and-Authorizations-for-Joule-with-Microsoft-365-Copilot-in-Microsoft-Teams)
-  - [Integrating Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Integrating-Joule-with-Microsoft-365-Copilot)
-  - [Limitations for Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Limitations-for-Joule-with-Microsoft-365-Copilot)
-- [Integrating Joule with SAP Systems](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Integrating-Joule-with-SAP-Systems)
-- [Running Booster for Joule Integration](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Run-Booster-for-Joule-Integration)
+- [Using SAP Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule)<br>
+- [Using Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-Joule-with-Microsoft-365-Copilot)<br>
+  - [Roles and Authorizations for Joule with Microsoft 365 Copilot in Microsoft Teams](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Roles-and-Authorizations-for-Joule-with-Microsoft-365-Copilot-in-Microsoft-Teams)<br>
+  - [Integrating Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Integrating-Joule-with-Microsoft-365-Copilot)<br>
+  - [Limitations for Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Limitations-for-Joule-with-Microsoft-365-Copilot)<br>
+- [Monitoring](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Monitoring)<br>
+- [Troubleshooting](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Troubleshooting)<br>
 
 ## Tenant administrators
 * [Joule Admin Center](/fraukebecker/tcloc-team-navigators/wiki/Joule-Admin-Center)<br>
   * [Accessing the Joule Admin Center](/fraukebecker/tcloc-team-navigators/wiki/Accessing-the-Joule-Admin-Center)<br>
   * [Managing the destination mapping](/fraukebecker/tcloc-team-navigators/wiki/Managing-the-destination-mapping)<br>
-  * [Resetting to default destination mapping](/fraukebecker/tcloc-team-navigators/wiki/Resetting-to-default-destination-mapping)
+  * [Resetting to default destination mapping](/fraukebecker/tcloc-team-navigators/wiki/Resetting-to-default-destination-mapping)<br>
 
 ## SAP consultants
-* [Enable SAP Joule for Consultants in your SAP BTP Account](/fraukebecker/tcloc-team-navigators/wiki/Enable-SAP-Joule-for-Consultants-in-your-SAP-BTP-Account)
+* [Enabling SAP Joule for Consultants in your SAP BTP Account](/fraukebecker/tcloc-team-navigators/wiki/Enable-SAP-Joule-for-Consultants-in-your-SAP-BTP-Account)<br>
 
 ## SAP administrators
 * [Setting up Custom Domains for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule)<br>
   * [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule#before-you-begin)<br>
   * [Setting up a Custom Domain](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)<br>
   * [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)<br>
-  * [Setting up OpenID in the SAP Identity Authentication Tenant](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-OpenID-in-the-SAP-Identity-Authentication-Tenant)
+  * [Setting up OpenID in the SAP Identity Authentication Tenant](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-OpenID-in-the-SAP-Identity-Authentication-Tenant)<br>
 * [Setting up Trusted Domains in Identity Authentication](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication)<br>
-  * [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication#before-you-begin)<br>
-  * [Setting up a Trusted Domain](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication#setting-up-a-trusted-domain)<br>
-* [Unsubscribing from Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Unsubscribing-from-Joule)
-  * [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Unsubscribing-from-Joule#before-you-begin)<br>
-  * [Deleting your Joule subscription](/fraukebecker/tcloc-team-navigators/wiki/Unsubscribing-from-Joule#deleting-your-joule-subscription)<br>
-
-
-
+* [Integrating Joule with SAP Systems](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Integrating-Joule-with-SAP-Systems)<br>
+* [Running Booster for Joule Integration](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Run-Booster-for-Joule-Integration)<br>
+* [Unsubscribing from Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Unsubscribing-from-Joule)<br>
