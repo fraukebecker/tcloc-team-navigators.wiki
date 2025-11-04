@@ -15,12 +15,12 @@ This section explains how to add, configure and save a newly created trusted dom
 4. All the trusted domains together, including their space separators, can't be more than 2048 characters.
 5. Save your entries.
 
-## Previous
+### Previous:
 * [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Before-you-begin)
 * [Setting up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)
 
-## Next
+### Next:
 * [Setting up OpenID in the SAP Identity Authentication Tenant]() 
 
-## Related information
+### Related information:
 * [Configure Trusted Domains for Multi-environment Subaccounts](https://help.sap.com/docs/btp/sap-business-technology-platform/configure-trusted-domains-for-sap-authorization-and-trust-management-service?version=Cloud). 
