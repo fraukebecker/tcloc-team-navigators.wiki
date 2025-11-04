@@ -1,3 +1,5 @@
+_Target users: Tenant administrators_
+
 ## Summary
 With your tenant administrator credentials, you can access the Joule Admin Center to customize select admin configurations.
 
@@ -16,3 +18,9 @@ With your tenant administrator credentials, you can access the Joule Admin Cente
 
 ## Result
 The Joule Admin Center is set up and you can customize configurations.
+
+---
+### Related information:
+* [Joule Admin Center](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Joule-Admin-Center)
+* [Managing the destination mapping](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Managing-the-destination-mapping)
+* [Resetting to default destination mapping](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Resetting-to-default-destination-mapping)
