@@ -3,8 +3,8 @@
 
 #### Difficulty: Beginner
 
-### Purpose
-Allow your application with a custom domain to work with Joule.
+### Overview
+This step lets your company's custom applications securely connect with Joule. You do this to allow Joule to access and analyze data from your internal business systems.
 
 >### Before you start
 >You need: **Subaccount administrator** role
