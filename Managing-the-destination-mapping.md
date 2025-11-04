@@ -1,5 +1,5 @@
 ## Before you begin
-**Target users**: SAP administrator, customer tenant administrator
+_Target users: SAP administrator, customer tenant administrator_
 
 ## Summary
 The SAP Business Technology Platform (BTP) destination name mapped from SAP is required to connect between Joule and the remote service or API in the target business tenant.
@@ -22,4 +22,9 @@ Updates are reflected in Joule conversations that are started after the updates,
 ## Result
 Once the changes are successfully updated for the Joule assistant, the changes are reflected in the Admin Center as well.
 
+---
+### Related information:
+* [Joule Admin Center](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Joule-Admin-Center)
+* [Accessing the Joule Admin Center](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Accessing-the-Joule-Admin-Center)
+* [Resetting to default destination mapping](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Resetting-to-default-destination-mapping)
 
