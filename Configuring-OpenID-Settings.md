@@ -1,5 +1,5 @@
 
-## Configure OpenID Settings
+## Configuring OpenID Settings
 
 ### Overview
 This step lets you set up secure login for your custom Joule domain using your company's identity system. You do this to ensure only authorized users can access Joule while maintaining single sign-on across your applications.
