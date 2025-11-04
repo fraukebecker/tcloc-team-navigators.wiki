@@ -1,12 +1,9 @@
 # Before you begin 
-_Target user: SAP administrator_
+_Target users: SAP administrator_
 
 ## Summary
 
-This section contains instructions on how to add the custom Joule domain as a Trusted Domain in the Identity Authentication.
-
-_For more information on setting up Trusted Domains, see [Configure Trusted Domains](https://help.sap.com/docs/identity-authentication/identity-authentication/configure-trusted-domains?version=Cloud)._
-
+This section explains how to add the custom Joule domain as a Trusted Domain in the Identity Authentication so that you can use the Joule overlay in your applications.
 
 ## Prerequisites
 Required role: Manage Tenant Configuration 
@@ -20,11 +17,11 @@ _For more information on how to assign administrator roles, see [Edit Administra
 
    At the top of the page, you can view the administrative and license relevant information of the tenant.
 
-   <img width="800" height="100" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20admin%20and%20licence%20info.png" /> 
+   <img width="800" height="100" alt="image" src="/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20admin%20and%20licence%20info.png" /> 
 
 3. Under Customization, choose the Trusted Domains list item.
 
-   <img width="800" height="100" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20Trusted%20Domains.png" />
+   <img width="800" height="100" alt="image" src="/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20Trusted%20Domains.png" />
 
 4. Press the + (Add) button.
 5. Type the URL of the trusted host in the field.
@@ -44,9 +41,7 @@ _For more information on how to assign administrator roles, see [Edit Administra
 ## Result
 If the operation is successful, the system displays the message **Trusted Domains updated**.
 
- <img width="800" height="360" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/Trust_config.jpg" />
+ <img width="800" height="100" alt="image" src="/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20Trusted%20Domains%20Updated.png" />
 
-_[placeholder for screenshot showing Trusted Domains updated message]_
-
-### Related information
+### Related information:
 * [Setting up Custom Domains for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule)
