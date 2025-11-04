@@ -2,10 +2,13 @@
 ## Using SAP Joule
 #### Difficulty: Beginner
 
+### Overview
+SAP Joule is an AI assistant built directly into business applications. It helps you get answers and complete tasks by understanding your questions in plain language and using your company's own data to provide relevant insights and automate processes.
+
 ### What Joule Does
 Joule is a digital assistant that helps you work with your SAP applications using natural language.
 
-### How to Use Joule
+### How to Chat with Joule
 
 1. **Open Joule**
    - Click the Joule spark icon in your SAP application header
