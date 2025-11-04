@@ -1,7 +1,5 @@
 _Target users: SAP users_
 
-# Using Joule with Microsoft 365 Copilot
-
 <!-- ### Difficulty: Intermediate -->
 
 ## Overview
@@ -39,12 +37,13 @@ Joule works inside Microsoft 365 Copilot Business Chat as a custom agent. You ca
 > 
 > Joule will notify you when Step 4 becomes available.
 
+---
 ### Related Information:
 * [Roles and Authorizations for Joule with Microsoft 365 Copilot/Microsoft Teams](https://help.sap.com/docs/joule/serviceguide/roles-and-authorizations-for-joule-with-microsoft-365-copilot-microsoft-teams?locale=en-US&state=PRODUCTION&version=CLOUD)
 * [Integrating Joule with Microsoft 365 Copilot](https://help.sap.com/docs/joule/serviceguide/integrating-joule-with-microsoft-365-copilot?locale=en-US&state=PRODUCTION&version=CLOUD)
 * [Limitations for Joule with Microsoft 365 Copilot](https://help.sap.com/docs/joule/serviceguide/limitations-for-joule-with-microsoft-365-copilot?locale=en-US&state=PRODUCTION&version=CLOUD)
-* [Using Joule](https://help.sap.com/docs/joule/serviceguide/using-joule)
+* [Using SAP Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule)
 * [Security](https://help.sap.com/docs/joule/serviceguide/security)
 * [Accessibility Features in Joule](https://help.sap.com/docs/joule/serviceguide/accessibility-features-in-joule)
-* [Monitoring and Troubleshooting](https://help.sap.com/docs/joule/serviceguide/troubleshooting)
-* [SAP Joule appInformation published on non-SAP site](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fappsource.microsoft.com%2Fen-us%2Fproduct%2Foffice%2Fwa200008645)
+* [Monitoring](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Monitoring)
+* [Troubleshooting](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Troubleshooting)
