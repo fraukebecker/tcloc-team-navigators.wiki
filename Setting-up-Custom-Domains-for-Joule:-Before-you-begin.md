@@ -1,24 +1,26 @@
 ## Summary
 
-This section explains how to set up a Custom Domain for Joule. 
+This section explains what you need to set up a Custom Domain for Joule. 
 
-Before you proceed, you need to have the correct authorizations. 
+Make sure that you have the following authorizations/roles and subscriptions. 
 
 | **Requirement** | **Type** | **Needed For** |
 :--- | :--- | :---
-| Custom Domain Administrator | Authorization/ Role | To set up a custom domain for Joule |
-| Subaccount Administrator | Authorization/ Role | To subscribe to the Custom Domain Manager for the Joule BTP account |
+| Custom Domain Administrator | Authorization/Role | To set up a custom domain for Joule |
+| Subaccount Administrator | Authorization/Role | To subscribe to the Custom Domain Manager for the Joule BTP account |
 | Custom Domain Manager | Subscription | To use the Custom Domain Manager |
 
 
-### Subscribing to the Custom Domain Manager
 
-To use the **Custom Domain Manager**, go to the _Instances and Subscriptions_ tab of your subaccount in the SAP BTP cockpit and subscribe to it.
+### Subscription to the Custom Domain Manager
 
-_For more information on using the Custom Domain Manager, see [Initial Setup](https://help.sap.com/docs/custom-domain/custom-domain-manager/initial-setup?version=Cloud)._<!-- This could be listed under "Related information" as well. -->
+To find out if you are subscribed to the **Custom Domain Manager**, check your Subscriptions under the _Instances and Subscriptions_ tab on the relevant subaccount in your SAP BTP cockpit.
+
+_[placeholder screenshot of SAP BTP cockpit highlighting Custom Domain Manager on Subscriptions tab in Instances and Supscriptions section of subaccount]_
 
 ### Related information:
 
+* [Setting up the Custom Domain Manager](https://help.sap.com/docs/custom-domain/custom-domain-manager/initial-setup?version=Cloud)
 * [Setting up Custom Domains](https://help.sap.com/docs/custom-domain/custom-domain-manager/configuring-custom-domains?locale=en-US&q=custom+domain+administrator)
 * [Managing Reserved and Custom Domains](https://help.sap.com/docs/custom-domain/custom-domain-manager/manage-reserved-and-custom-domains?version=Cloud)
 
