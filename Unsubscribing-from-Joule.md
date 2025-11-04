@@ -1,5 +1,4 @@
-# Before you begin
-
+# Unsubscribing from Joule
 _Target users: SAP administrators_
 
 ## Summary
@@ -18,8 +17,6 @@ This section explains how to unsubscribe from Joule and delete the service insta
 ## Prerequisites
 Role: TBC
 
-# Deleting your Joule subscription
-
 ## Steps
 
 1. Open the [Cockpit](https://account.hana.ondemand.com/cockpit/#/home/allaccounts) of your subaccount.
@@ -27,7 +24,6 @@ Role: TBC
 3. In the navigation pane on the left, click _Instances and Subscriptions_. 
 
     <img width="800" height="400" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20left%20nav%20-%20instances%20and%20subscriptions.png" />
-
    
 4. On the _Subscriptions_ tab, under the 'Applications' subheading, find the application Joule. 
 
@@ -42,6 +38,7 @@ The subscription is deleted.
 
 <img width="800" height="400" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20Joule%20deleted.png" />
 
+---
 ### Related information:
 * [Joule Onboarding Guide](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Joule-Onboarding-Guide)
 * [Running the Joule booster](/fraukebecker/tcloc-team-navigators/wiki/Run-Booster-for-Joule-Integration)
