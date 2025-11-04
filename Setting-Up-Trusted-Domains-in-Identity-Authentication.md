@@ -1,11 +1,11 @@
 # Before you begin 
-**[Intended user: text/icon TBC]**
+_Target user: SAP administrator_
 
 ## Summary
 
-This section contains instructions on how to add the domain of the integration product as a Trusted Domain in the Identity Authentication.
+This section contains instructions on how to add the custom Joule domain as a Trusted Domain in the Identity Authentication.
 
-_For more information on configuring Trusted Domains, see [Configure Trusted Domains](https://help.sap.com/docs/identity-authentication/identity-authentication/configure-trusted-domains?version=Cloud)._
+_For more information on setting up Trusted Domains, see [Configure Trusted Domains](https://help.sap.com/docs/identity-authentication/identity-authentication/configure-trusted-domains?version=Cloud)._
 
 
 ## Prerequisites
@@ -53,3 +53,6 @@ If the operation is successful, the system displays the message **Trusted Domain
  <img width="800" height="360" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/Trust_config.jpg" />
 
 _[placeholder for screenshot showing Trusted Domains updated message]_
+
+### Related information
+* [Setting up Custom Domains for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule)
