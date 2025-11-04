@@ -1,4 +1,4 @@
-## Add Trusted Domain in SAP BTP
+## Adding Trusted Domain in SAP BTP
 
 #### Difficulty: Begginer
 
