@@ -3,8 +3,8 @@
 
 #### Difficulty: Medium
 
-### Purpose
-Quickly configure your SAP systems to work with Joule using an automated setup tool.
+### Overview
+This automated tool sets up the connection between your SAP systems and Joule. It guides you through the configuration process to quickly enable the AI assistant for your business data.
 
 ### Before You Start
 - You need administrator access to your SAP BTP subaccount
