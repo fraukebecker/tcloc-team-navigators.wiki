@@ -1,15 +1,14 @@
 _Target users: SAP users_
 
-## Using SAP Joule
 <!-- #### Difficulty: Beginner --> <!-- hid difficulty and added target user for consistency with other sections -->
 
-### Overview
+## Overview
 SAP Joule is an AI assistant built directly into business applications. It helps you get answers and complete tasks by understanding your questions in plain language and using your company's own data to provide relevant insights and automate processes.
 
-### What Joule Does
+## What Joule Does
 Joule is a digital assistant that helps you work with your SAP applications using natural language.
 
-### How to Chat with Joule
+## How to Chat with Joule
 
 1. **Open Joule**
    - Click the Joule spark icon in your SAP application header
@@ -28,6 +27,6 @@ Joule is a digital assistant that helps you work with your SAP applications usin
 > Your chat will automatically end after 8 hours of inactivity. To start a new chat, select the <kbd class="keyword key key">New Conversation</kbd> button in the notification you receive
 
 ![Joule Conversation Expiry Screen](https://help.sap.com/doc/3fdd7b321eb24d1b9d40605dce822e84/CLOUD/en-US/loioa22b3fb10f0242f8b86be0fe1467873f_LowRes.png)
-
+---
 ### Related information:
 * [Using Joule with Microsoft 365 Copilot](/fraukebecker/tcloc-team-navigators/wiki/Using-Joule-with-Microsoft-365-Copilot)
