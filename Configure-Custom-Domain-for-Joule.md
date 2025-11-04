@@ -2,6 +2,9 @@
 
 #### Difficulty Level: Intermediate
 
+### Overview
+This process lets you use your company's own web address to access Joule instead of a standard SAP URL. You would do this to maintain your organization's branding and provide a consistent web address for users.
+
 > ### **Important Note: Before You Start**  
 > Check you have these roles:
 > - Custom Domain Administrator
@@ -20,8 +23,8 @@
 
 ---
 
-### If you need to become a **Custom Domain Administrator:**
-Follow these steps [found here](https://help.sap.com/docs/custom-domain/custom-domain-manager/initial-setup)
+> ### Note: If you need to become a **Custom Domain Administrator:**
+> Follow these steps found here: [Custom Domain Manager Setup Guide](https://help.sap.com/docs/custom-domain/custom-domain-manager/initial-setup)
 
 
  ### If you need to become a **Subaccount Administrator:** 
