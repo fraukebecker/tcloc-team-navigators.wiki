@@ -1,6 +1,7 @@
+_Target users: SAP users_
 
 ## Using SAP Joule
-#### Difficulty: Beginner
+<!-- #### Difficulty: Beginner --> <!-- hid difficulty and added target user for consistency with other sections -->
 
 ### Overview
 SAP Joule is an AI assistant built directly into business applications. It helps you get answers and complete tasks by understanding your questions in plain language and using your company's own data to provide relevant insights and automate processes.
