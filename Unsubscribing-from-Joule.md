@@ -24,16 +24,18 @@ Role: TBC
 
 1. Open the [Cockpit](https://account.hana.ondemand.com/cockpit/#/home/allaccounts) of your subaccount.
 2. Open your Subaccount tile. 
-3. In the navigation pane on the left, click Instances and Subscriptions. 
+3. In the navigation pane on the left, click _Instances and Subscriptions_. 
 
-   _[add screenshot showing left navigation pane with Instances and Subscriptions highlighted]_
-4. Under the Subscriptions tab, find the application Joule. 
+    <img width="800" height="400" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20left%20nav%20-%20instances%20and%20subscriptions.png" />
 
-   _[add screenshot showing main screen with Joule highlighted under Applications subheading on Subscriptions tab]_
+   
+4. On the _Subscriptions_ tab, under the 'Applications' subheading, find the application Joule. 
+
+    <img width="800" height="400" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20Joule%20on%20Subscriptions%20tab.png" />
+
 5. Under the actions menu (<img width="30" height="20" alt="image" src=" https://github.com/fraukebecker/tcloc-team-navigators/blob/main/actions.svg" />) on the right, click Delete.
 
-   _[add screenshot showing dropdown from actions menu with Delete action highlighted]_
-
+    <img width="800" height="400" alt="image" src="https://github.com/fraukebecker/tcloc-team-navigators/blob/main/SC%20-%20delete%20action.png" />
 
 ## Result
 The subscription is deleted.
