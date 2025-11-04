@@ -1,3 +1,6 @@
+# Before you begin
+_Target users: SAP administrators_
+
 ## Summary
 
 This section contains a step-by-step guide for how to set up a Custom Domain for Joule. 
@@ -11,10 +14,9 @@ Make sure that you have the following authorizations/roles and subscriptions.
 | Custom Domain Manager | Subscription | To use the Custom Domain Manager |
 
 
+### Checking your subscription to the Custom Domain Manager
 
-### Subscription to the Custom Domain Manager
-
-To find out if you are subscribed to the **Custom Domain Manager**, check your Subscriptions under the _Instances and Subscriptions_ tab on the relevant subaccount in your SAP BTP cockpit.
+To find out if you are subscribed to the **Custom Domain Manager**, go to the _Instances and Subscriptions_ section in the relevant subaccount in your SAP BTP cockpit and check under the Subscriptions tab.
 
 _[placeholder screenshot of SAP BTP cockpit highlighting Custom Domain Manager on Subscriptions tab in Instances and Supscriptions section of subaccount]_
 
