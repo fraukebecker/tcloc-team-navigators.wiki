@@ -1,3 +1,6 @@
+# Joule Admin Centre
+_Target users: SAP consultants_
+
 ## Summary
 The Joule Admin Center is a tenant-specific user interface for customers within the SAP Business Technology Platform (BTP). It enables customers' administrators to customize select Joule configurations. For more information, refer to role assignments in BTP, see [Define a Role Collection](https://help.sap.com/docs/btp/sap-business-technology-platform/define-role-collection?version=Cloud) and [Assigning Role Collections to Users or User Groups](https://help.sap.com/docs/btp/sap-business-technology-platform/assigning-role-collections-to-users-or-user-groups?version=Cloud).
 
@@ -44,3 +47,9 @@ The following limitations apply to customer-managed system aliases:
 * As part of the Joule content, if the line of business teams want any system alias to be managed by customers for destination mappings, the respective content is marked accordingly to show in the Joule admin center.<br>
 * A customer's tenant administrator can only manage the destination mapping for a system alias exposed from the SAP line of business content development teams and cannot add new entries manually.<br>
 * No entries will be available if there is no customer managed system alias required and the customer/tenant admin has no action to take here (all destination creation and mapping are automated from the Joule booster setup and no customer changes are required).
+
+---
+### Related information:
+* [Accessing the Joule Admin Center](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Accessing-the-Joule-Admin-Center)
+* [Managing the destination mapping](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Managing-the-destination-mapping)
+* [Resetting to default destination mapping](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Resetting-to-default-destination-mapping)
