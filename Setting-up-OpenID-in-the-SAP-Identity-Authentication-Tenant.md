@@ -48,11 +48,11 @@ Required role:
 ## Result
 Once the application has been changed, the system displays the message `Application <name of application> updated`.
 
-### Previous
+### Previous:
 * [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Before-you-begin)<br>
 * [Setting up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)<br>
 * [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)<br>
 
-### Related information
+### Related information:
 * [Format of redirect and post-logout redirect URIs](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/openid-connect-application-configurations?version=Cloud)
 * [Configuring trust](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/oidc-trust-configure-openid-connect-application-for-authorization-code-flow?q=openid)
