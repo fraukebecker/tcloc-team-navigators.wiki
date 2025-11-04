@@ -1,5 +1,5 @@
 
-## Integrate Joule into Applications Using Custom Domains
+## Integrating Joule into Applications Using Custom Domains
 
 #### Difficulty: Beginner
 
