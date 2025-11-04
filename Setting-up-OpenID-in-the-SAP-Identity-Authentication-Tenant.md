@@ -49,7 +49,7 @@ Required role:
 Once the application has been changed, the system displays the message `Application <name of application> updated`.
 
 ### Previous:
-* [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Before-you-begin)<br>
+* [Before you begin](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule#before-you-begin)<br>
 * [Setting up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)<br>
 * [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)<br>
 
