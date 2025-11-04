@@ -1,12 +1,11 @@
-# Before you begin
+# Setting up Trusted Domains in SAP BTP
 _Target users: SAP administrators_
 
 ## Summary
-This section explains how to add, configure and save a newly created trusted domain, which will allow the use of single sign-on (SSO). 
+This section explains how to add, configure and save a newly created trusted domain to allow the use of single sign-on (SSO). 
 
 ## Prerequisites
-
-# Setting up a Trusted Domain
+Required role: Custom Domain Administrator 
 
 ## Steps
 1. Go to your subaccount and choose Security Settings.
@@ -14,6 +13,10 @@ This section explains how to add, configure and save a newly created trusted dom
 3. Enter the host name for the trusted domain. For example: https://store.example.com.
 4. All the trusted domains together, including their space separators, can't be more than 2048 characters.
 5. Save your entries.
+
+## Result
+
+Trusted Domain has been set up and the custom Joule domain can now be used for application overlays.
 
 ---
 ### Previous:
@@ -24,4 +27,4 @@ This section explains how to add, configure and save a newly created trusted dom
 * [Setting up OpenID in the SAP Identity Authentication Tenant]() 
 ---
 ### Related information:
-* [Configure Trusted Domains for Multi-environment Subaccounts](https://help.sap.com/docs/btp/sap-business-technology-platform/configure-trusted-domains-for-sap-authorization-and-trust-management-service?version=Cloud). 
+* [Configure Trusted Domains for Multi-environment Subaccounts](https://help.sap.com/docs/btp/sap-business-technology-platform/configure-trusted-domains-for-sap-authorization-and-trust-management-service?version=Cloud)
