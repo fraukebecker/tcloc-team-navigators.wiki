@@ -1,10 +1,11 @@
-# Before you begin 
+# Setting up OpenID in the SAP Identity Authentication Tenant
 _Target users: SAP administrators_
 
-## Summary
+## Before you begin
+### Summary
 This section explains how to set up OpenID in the SAP Identity Authentication Tenant so that users can log in with the same email and password they use for other applications (single sign-on).
 
-## Prerequisites
+### Prerequisites
 Required role:
 
 ## Steps
@@ -46,13 +47,15 @@ Required role:
 > Remember to configure trust on the client side. 
 
 ## Result
+
 Once the application has been changed, the system displays the message `Application <name of application> updated`.
 
+---
 ### Previous:
 * [Before you begin](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule#before-you-begin)<br>
 * [Setting up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)<br>
 * [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)<br>
-
+---
 ### Related information:
 * [Format of redirect and post-logout redirect URIs](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/openid-connect-application-configurations?version=Cloud)
 * [Configuring trust](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/oidc-trust-configure-openid-connect-application-for-authorization-code-flow?q=openid)
