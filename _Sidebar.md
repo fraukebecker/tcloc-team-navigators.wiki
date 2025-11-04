@@ -9,7 +9,7 @@
   - [Integrating Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Integrating-Joule-with-Microsoft-365-Copilot)
   - [Limitations for Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Limitations-for-Joule-with-Microsoft-365-Copilot)
 - [Integrating Joule with SAP Systems](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Integrating-Joule-with-SAP-Systems)
-- [Run Booster for Joule Integration](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Run-Booster-for-Joule-Integratio)
+- [Run Booster for Joule Integration](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Run-Booster-for-Joule-Integration)
 
 ## Tenant administrators
 * [Joule Admin Center](/fraukebecker/tcloc-team-navigators/wiki/Joule-Admin-Center)<br>
