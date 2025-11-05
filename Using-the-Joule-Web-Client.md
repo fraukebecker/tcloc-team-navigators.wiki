@@ -17,7 +17,7 @@ This feature ensures a structured workflow, helping users track multiple discuss
 
 ### Illustration: Conversation Lifecycle
 
-![Example image of Joule](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/e6e39f7e5b5cdf96961cc44d34402d2cbba07f04/Joule.png)  <!-- added alt text -->
+![Example image of Joule](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/e6e39f7e5b5cdf96961cc44d34402d2cbba07f04/Joule.png)  <!-- expanded alt text -->
 
 ## Example Scenario
 
