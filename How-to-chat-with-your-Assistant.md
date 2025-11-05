@@ -2,7 +2,7 @@ _Target Users: SAP Users_   <!-- added target users -->
 
 # Table of Contents
 
-[Summary](#Summary)
+[Overview](#Overview)   <!-- changed to overview for consistency -->
 
 [Prerequisites](#Prerequisites)
 
@@ -14,7 +14,7 @@ _Target Users: SAP Users_   <!-- added target users -->
 
 
 # Starting a Conversation
-## Summary
+## Overview
 
 You can start a new conversation with your assistant directly in the Joule Web Client.
 When you open the Web Client, the assistant greets you and provides example prompts to help you begin interacting immediately.
