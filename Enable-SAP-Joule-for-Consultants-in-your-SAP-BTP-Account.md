@@ -1,7 +1,6 @@
 _Target Users: Sap Consultants_  <!-- added target users -->
 
-##
-Overview
+## Overview
 This page teaches consultants how to activate and configure the SAP Joule AI assistant, enabling them to provide AI-powered support to their clients.  <!-- added overview section -->
 
 
