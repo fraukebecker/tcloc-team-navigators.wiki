@@ -1,6 +1,7 @@
 # Roles and Authorizations for Joule with Microsoft 365 Copilot in Microsoft Teams
 _Target users: SAP users_
 
+<!-- Looks good to me -->
 <!-- #### Difficulty: Beginner -->
 
 ## Overview
