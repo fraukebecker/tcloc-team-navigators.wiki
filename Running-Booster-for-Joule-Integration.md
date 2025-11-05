@@ -1,7 +1,7 @@
+_Target Users: SAP Administrators_
 
 ## Running the Joule Setup Booster
 
-#### Difficulty: Medium
 
 ### Overview
 This automated tool sets up the connection between your SAP systems and Joule. It guides you through the configuration process to quickly enable the AI assistant for your business data.
