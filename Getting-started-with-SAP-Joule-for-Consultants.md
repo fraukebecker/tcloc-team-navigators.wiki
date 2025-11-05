@@ -1,3 +1,5 @@
+_Target users: SAP users_
+
 ## Summary
 
 This task explains how to access and start using SAP Joule for Consultants, including logging in, verifying account permissions, and beginning your first conversation with the AI assistant.
@@ -5,7 +7,7 @@ By the end of this task, users will be able to successfully launch Joule and int
 
 ## Steps
 
-### 1. Access SAP Joule for Consultants
+### 1. Access SAP Joule for Consultants.
 
 * Open the dedicated URL provided by your organization.
 
@@ -14,13 +16,13 @@ By the end of this task, users will be able to successfully launch Joule and int
 * For more details on using Joule as a standalone application, see:
 [[Using the Joule Web Client]].
 
-### 2. Verify Permissions and Registration
+### 2. Verify Permissions and Registration.
 
 * Ensure that your account permissions and registration have been properly configured by your system administrator.
 
 * Contact your admin if access is restricted or if you encounter login issues.
 
-### 3. Explore the Landing Page
+### 3. Explore the Landing Page.
 
 * Once logged in, you’ll see a welcome message:
 
@@ -28,7 +30,7 @@ By the end of this task, users will be able to successfully launch Joule and int
 
 * The page displays key options for starting conversations and accessing Joule’s features.
 
-### 4. Start a Conversation
+### 4. Start a Conversation.
 
 * In the input field at the bottom of the screen, type your question or request.
 
