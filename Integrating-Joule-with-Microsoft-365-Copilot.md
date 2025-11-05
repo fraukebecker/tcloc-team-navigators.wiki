@@ -60,6 +60,8 @@ This process connects your SAP Joule AI assistant with Microsoft 365 Copilot, al
 > **Data Responsibility Notice:**\
 > SAP does not control the data processed by Microsoft 365 Copilot. The decision to use this service is the customer's responsibility, and all use is subject to the terms of the agreement between the customer and Microsoft.
 
+[![youtube video aid for Installing the SAP Joule App in Microsoft 365](https://img.youtube.com/vi/pG0BhvSLHTc/0.jpg)](https://www.youtube.com/watch?v=pG0BhvSLHTc)
+
 ---
 ### Related information:
 - [Using Joule with Microsoft 365 Copilot](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-Joule-with-Microsoft-365-Copilot)
