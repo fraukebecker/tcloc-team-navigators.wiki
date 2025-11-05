@@ -1,4 +1,3 @@
-# Getting Started with SAP Joule for Consultants
 ## Summary
 
 This task explains how to access and start using SAP Joule for Consultants, including logging in, verifying account permissions, and beginning your first conversation with the AI assistant.
