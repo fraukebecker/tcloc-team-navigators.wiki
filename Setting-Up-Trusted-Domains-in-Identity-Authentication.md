@@ -1,4 +1,3 @@
-# Setting up Trusted DOmains in Identity Authentication
 _Target users: SAP administrator_
 
 ## Summary
