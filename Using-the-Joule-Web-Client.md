@@ -1,11 +1,10 @@
 # Managing Multiple Conversations in Joule Web Client
-## Summary
 
+## Overview
 Joule allows users to manage multiple conversations efficiently through the side navigation panel.
 You can create, rename, switch between, or delete active conversations while maintaining visibility of expired conversations for reference.
 
-## Detailed Overview
-
+## Detailed Summary
 The Joule Web Client enables users to organize and revisit interactions by managing both active and expired conversations directly from the side navigation panel.
 This feature ensures a structured workflow, helping users track multiple discussions with the assistant without losing historical data.
 
