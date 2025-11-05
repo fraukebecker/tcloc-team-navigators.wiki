@@ -6,7 +6,9 @@ _Target users: SAP users_
 ## Overview
 This process connects your SAP Joule AI assistant with Microsoft 365 Copilot, allowing users to ask questions that combine data from both systems. This gives employees one place to go to get answers using both SAP business information and Microsoft 365 documents.
 
-### Before You Begin
+![image of Joule with Microsoft 365 Copilot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRloqPuhhxGHV7ARjYeEXqd3HgJ1AIpzM27Aw&s)
+
+## Before You Begin
 
 **Be sure you have:**
 
