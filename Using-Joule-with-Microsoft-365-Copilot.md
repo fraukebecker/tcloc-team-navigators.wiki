@@ -5,7 +5,7 @@ _Target users: SAP users_
 ## Overview
 This lets you use Joule directly within Microsoft 365 applications like Copilot Business Chat. You would do this to ask questions that combine your SAP business data with information from your Microsoft 365 documents and emails in a single conversation.
 
-![promotional picture of Joule with Microsoft 365 Copilot](https://i.ytimg.com/vi/YtCA_Xjysb4/maxresdefault.jpg)https://i.ytimg.com/vi/YtCA_Xjysb4/maxresdefault.jpg
+![promotional picture of Joule with Microsoft 365 Copilot](https://i.ytimg.com/vi/YtCA_Xjysb4/maxresdefault.jpg)
 
 ## How It Works
 Joule works inside Microsoft 365 Copilot Business Chat as a custom agent. You can ask questions that combine SAP data (through Joule) and Microsoft 365 data.
