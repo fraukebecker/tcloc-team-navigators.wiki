@@ -1,17 +1,21 @@
 _Target Users: SAP Administrators_
 
-## Running the Joule Setup Booster
+# Running the Joule Setup Booster
 
-
-### Overview
+## Summary <!-- changed from Overview for consistency with other pages and template -->
 This automated tool sets up the connection between your SAP systems and Joule. It guides you through the configuration process to quickly enable the AI assistant for your business data.
 
-### Before You Start
-- You need administrator access to your SAP BTP subaccount
-- Ensure your target SAP systems (like SAP S/4HANA Cloud) are running and accessible
-- Have your system connection details ready
+> [!NOTE]
+> Configuration changes may take some time to become fully active across all systems.
 
-### Steps to Run the Booster
+<!-- moved note up to beginning in line with content strategy -->
+
+## Prerequisites <!-- changed from Before You Start for consistency with other wiki pages and template -->
+- You need administrator access to your SAP BTP subaccount.
+- Ensure your target SAP systems (like SAP S/4HANA Cloud) are running and accessible.
+- Have your system connection details ready.
+
+## Steps <!-- deleted 'to Run the Booster' for consistency -->
 
 1. **Access the Booster Tool**
    - Log in to the SAP BTP Cockpit
@@ -31,11 +35,14 @@ This automated tool sets up the connection between your SAP systems and Joule. I
    - Click Finish to execute the configuration
    - Wait for the booster to complete the automated setup
 
-![example image to be replaced](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1OXEC1b9igGJp-AGUBn0FBUFc-VydXZ3KdQ&s)
+     ![example image to be replaced](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1OXEC1b9igGJp-AGUBn0FBUFc-VydXZ3KdQ&s)
 
-### What to Expect After Completion
+## Result <!-- changed from 'What to Expect After Completion' for consistency with other wiki pages and tempalte -->
 - Your SAP systems are now connected to Joule
 - You can start asking Joule questions about your business data
 - The booster has configured all necessary technical settings automatically
 
-> **Important Note:** Configuration changes may take some time to become fully active across all systems.
+---
+### Related information:
+* [Integrating Joule with SAP Systems](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Integrating-Joule-with-SAP-Systems)
+* [Unsubscribing from Joule](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Unsubscribing-from-Joule)
