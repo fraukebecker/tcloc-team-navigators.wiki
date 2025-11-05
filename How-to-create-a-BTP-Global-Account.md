@@ -1,3 +1,8 @@
+_Target users: SAP consultants_    <!-- added target users -->
+
+## Overview 
+This page teaches SAP consultants how to create and set up a BTP global account, which is required to access and use the SAP Joule for Consultants AI service.   <!-- added overview section -->
+
 ## What is SAP Joule for Consultants
 
 It is a ***cloud (SaaS) application*** built on the SAP Business Technology Platform (BTP). After completing the commercial agreements, an entitlement for SAP Joule for Consultants is added to your BTP global account. This allows you to set up and use the service.
@@ -10,7 +15,7 @@ A **global account** in SAP BTP is the main account that represents the agreemen
 
 ## To create a BTP Global Account, follow these simple steps:
 
-<img width="1570" height="502" alt="image" src="https://github.com/user-attachments/assets/c5a9d47a-7b33-4be1-b4f0-c277284e35fa" />
+<img width="1570" height="502" alt="image of a visual aid to create a BTP Global Account" src="https://github.com/user-attachments/assets/c5a9d47a-7b33-4be1-b4f0-c277284e35fa" />   <!-- added alt text for accessibility -->
 
 
 1. Your company’s IT Contact will receive a welcome email from SAP ([no.reply.provisioning@sap.com](mailto:no.reply.provisioning@sap.com)).
@@ -19,7 +24,7 @@ A **global account** in SAP BTP is the main account that represents the agreemen
 4. Log in with the global account administrator credentials provided in your email.
 5. Once logged in, you will see your global account(s) in the SAP BTP Cockpit.
 
-After creating your global account, it is recommended:
+### After creating your global account, it is recommended:    <!-- added header -->
 - Add at least one more global account administrator for support and backup.
 - Optionally, rename your global account to something easier to recognize.
 - Review your account entitlements to see the resources and services available.
