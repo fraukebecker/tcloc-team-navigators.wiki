@@ -31,6 +31,8 @@ This automated tool sets up the connection between your SAP systems and Joule. I
    - Click Finish to execute the configuration
    - Wait for the booster to complete the automated setup
 
+![example image to be replaced](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1OXEC1b9igGJp-AGUBn0FBUFc-VydXZ3KdQ&s)
+
 ### What to Expect After Completion
 - Your SAP systems are now connected to Joule
 - You can start asking Joule questions about your business data
