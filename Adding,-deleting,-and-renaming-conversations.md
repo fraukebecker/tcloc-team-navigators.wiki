@@ -17,7 +17,7 @@ This feature helps you organize your interactions efficiently and maintain a cle
 
 * The conversation title is automatically generated based on the first request-response interaction within the thread.
 
-See:![Add](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/HOW%20TO%20ADD.png)
+See:![visual aid showing the new conversation screen](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/HOW%20TO%20ADD.png)   <!-- modified alt text -->
 
 ### Step 2: Rename a Conversation
 
@@ -31,7 +31,7 @@ See:![Add](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83d
 
 * Enter the new name and confirm to save the updated title.
 
-See![Rename1](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/RENAME%201.png) ![Rename2](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/RENAME%202.png)
+See![visual aid showing where to click to rename the conversation example 1](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/RENAME%201.png) ![visual aid showing where to click to rename the conversation example 2](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/RENAME%202.png)   <!-- modified alt text -->
 
 ### Step 3: Delete a Conversation
 
@@ -40,7 +40,7 @@ See![Rename1](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde
 * Select Delete from the available options.
 
 * Confirm the deletion to remove the conversation permanently.
-See ![Delate](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/HOW%20TO%20DELETE.png)
+See ![visual aid showing how to delete a conversation](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/HOW%20TO%20DELETE.png)  <!-- modified alt text -->
 
 ## Result
 
