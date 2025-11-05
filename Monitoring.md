@@ -1,8 +1,8 @@
-***
+_Target users: SAP users_
 
-**Getting Support with SAP AI Software**
+## Getting Support with SAP AI Software
 
-If something isn’t working, try these easy steps:
+If something isn’t working, follow the three steps below to help SAP fix the issue faster:
 
 **1. Check the Service Status**
 
@@ -16,11 +16,23 @@ If something isn’t working, try these easy steps:
 
 - If you need more help, you can report your problem on the [SAP Support Portal](https://help.sap.com/docs/btp/sap-business-technology-platform/btp-getting-support?locale=en-US)
 
-#### To report the problem, use words in the Table below to tell SAP about it:
-<img width="658" height="183" alt="image" src="https://github.com/user-attachments/assets/487f4f23-9787-4ffa-8e4c-637f9613f09e" />
+#### To report the problem, use the Table below to tell SAP about it:
 
-<img width="1208" height="101" alt="image" src="https://github.com/user-attachments/assets/5ec83103-6701-4077-a39c-37b97d4a3239" />
+| Component Name | Component Description |
+---|---
+|CA-JOULE|Joule|
+|CA-JOULE-CLT-COP|SAP Joule/Microsoft 365 Copilot Integration|
+|CA-GAIF-SCC|Joule for Consultants|
 
-***
+> [!NOTE]
+> Before reporting a problem with the Joule Microsoft Copilot integration, make sure you have fulfilled the prerequisites for this integration.
 
-***If you follow these three steps, SAP can help you fix the issue faster***.
+<!-- <img width="658" height="183" alt="image" src="https://github.com/user-attachments/assets/487f4f23-9787-4ffa-8e4c-637f9613f09e" /> -->
+
+<!-- <img width="1208" height="101" alt="image" src="https://github.com/user-attachments/assets/5ec83103-6701-4077-a39c-37b97d4a3239" /> -->
+
+<!-- I hid the images posted and replaced them with the formatting for tables and notes -->
+
+---
+### Related information:
+* [Troubleshooting](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Troubleshooting)
