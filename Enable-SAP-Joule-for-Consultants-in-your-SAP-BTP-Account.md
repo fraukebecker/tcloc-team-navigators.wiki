@@ -1,5 +1,7 @@
+_Target Users: Sap Consultants_  <!-- added target users -->
 
-<img width="532" height="306" alt="image" src="https://github.com/user-attachments/assets/ed7d5cd2-8bd0-447b-850c-55dd7f2a171b" />
+
+<img width="532" height="306" alt="Image, with Joule you can save one and a half hours a day and increase productivity forty percent" src="https://github.com/user-attachments/assets/ed7d5cd2-8bd0-447b-850c-55dd7f2a171b" />  <!-- added alt text for accessibility -->
 
 ### How to Enable SAP Joule for Consultants
 
@@ -30,3 +32,5 @@
 19. If you see “***The service is up and running***,” add “***/joule***” at the end of your browser’s URL and press Enter. The Joule UI should appear.
 
 https://www.youtube.com/watch?v=EsONzsrSFQI
+
+[![youtube video titled How Joule Simplifies SAP Consulting to Drive Business Transformation](https://img.youtube.com/vi/EsONzsrSFQI/0.jpg)](https://www.youtube.com/watch?v=EsONzsrSFQI)  <!-- added video thumbnail and alt text -->
