@@ -1,4 +1,5 @@
-# SAP Joule for Consultants
+_Target users: SAP consultants_
+
 ## Summary
 
 SAP Joule for Consultants is a generative AI-powered copilot that helps SAP consultants work faster and smarter by providing accurate, SAP-grounded answers. It enhances design decisions, troubleshooting, and system optimization through expert-level guidance and contextual understanding.
@@ -29,17 +30,18 @@ Guidance & Instructions | Offers step-by-step support for setup, configuration, 
 Support & Troubleshooting | Delivers targeted solutions for resolving functional or operational issues within SAP systems.
 ABAP Code Interpretation | Explains ABAP code logic and structure, helping consultants understand and improve technical implementations.
 
-Note: Do not enter personal or confidential data into Joule prompts, as it is not designed to process or store personal information.
+>[!NOTE]
+>Note: Do not enter personal or confidential data into Joule prompts, as it is not designed to process or store personal information.
 
 ## Example
 
 A consultant working on an SAP S/4HANA implementation can use Joule to:
 
-1.   Ask: “Explain the logic of this ABAP class related to materials management.”
+* Ask: “Explain the logic of this ABAP class related to materials management.”
 
-2.   Receive a detailed explanation of the business logic, dependencies, and code flow.
+* Receive a detailed explanation of the business logic, dependencies, and code flow.
 
-3.  Request troubleshooting support for a configuration issue and receive SAP-compliant solution steps.
+* Request troubleshooting support for a configuration issue and receive SAP-compliant solution steps.
 
 ## Reference
 
