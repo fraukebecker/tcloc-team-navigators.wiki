@@ -1,4 +1,4 @@
-_Target users: SAP users_
+_Target users: SAP consultants_
 
 ## Summary
 
