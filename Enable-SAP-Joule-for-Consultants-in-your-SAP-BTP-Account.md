@@ -1,9 +1,13 @@
 _Target Users: Sap Consultants_  <!-- added target users -->
 
+##
+Overview
+This page teaches consultants how to activate and configure the SAP Joule AI assistant, enabling them to provide AI-powered support to their clients.  <!-- added overview section -->
+
 
 <img width="532" height="306" alt="Image, with Joule you can save one and a half hours a day and increase productivity forty percent" src="https://github.com/user-attachments/assets/ed7d5cd2-8bd0-447b-850c-55dd7f2a171b" />  <!-- added alt text for accessibility -->
 
-### How to Enable SAP Joule for Consultants
+## How to Enable SAP Joule for Consultants   <!-- changed heading to keep consistent -->
 
 1. Go to the ***BTP Cockpit*** with your web browser.  
 2. Check if your global account has the “***Joule***” and “***SAP Joule for Consultants***” entitlements.  
