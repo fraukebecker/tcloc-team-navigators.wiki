@@ -57,7 +57,7 @@ This displays your most recent typed messages, allowing quick edits or resubmiss
 The assistant responds to your input in real time. The green tick appears.
 You can continue chatting, send additional messages, or recall previous entries for faster interaction.
 
-See: ![Successful chat](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/bc5622e2eb8cd8b89614e837fac5fcb1014083dd/Successful%20Communication.webp)
+See: ![Successful chat](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/bc5622e2eb8cd8b89614e837fac5fcb1014083dd/Successful%20Communication.webp) 
 
 ## Example
 
@@ -66,12 +66,12 @@ You open the Joule Web Client and see a greeting message:
 
 "Hello! How can I assist you today? Try asking about your recent reports or system settings."
 
-#### Action:
+### Action:      <!-- modified headers -->
 You type:
 
 Show me the sales performance for the last quarter.
 
-#### Result:
+### Result:     <!-- modified headers -->
 The assistant responds:
 
 "Here’s the sales performance data for the last quarter, including regional breakdowns and total revenue figures."
