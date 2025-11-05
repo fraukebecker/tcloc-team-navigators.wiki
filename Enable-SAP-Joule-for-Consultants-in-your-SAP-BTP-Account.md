@@ -31,6 +31,4 @@ _Target Users: Sap Consultants_  <!-- added target users -->
 18. ***Log in*** with your IAS credentials.  
 19. If you see “***The service is up and running***,” add “***/joule***” at the end of your browser’s URL and press Enter. The Joule UI should appear.
 
-https://www.youtube.com/watch?v=EsONzsrSFQI
-
 [![youtube video titled How Joule Simplifies SAP Consulting to Drive Business Transformation](https://img.youtube.com/vi/EsONzsrSFQI/0.jpg)](https://www.youtube.com/watch?v=EsONzsrSFQI)  <!-- added video thumbnail and alt text -->
