@@ -1,6 +1,6 @@
 ## Run the Joule Setup Booster
 
-_Target users: SAP users_
+_Target users: SAP administrators_
 
 ### Overview
 The SAP Joule Booster is an automated tool that guides administrators through the technical setup to connect Joule, SAP's AI assistant, with your business systems like SAP S/4HANA or SAP SuccessFactors. Using this tool helps you quickly enable Joule so employees can start asking questions about company data using simple, natural language.
