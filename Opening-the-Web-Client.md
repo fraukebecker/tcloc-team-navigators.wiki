@@ -2,7 +2,7 @@ _Target Users: SAP Users_   <!-- added target users -->
 
 # Table of Content
 
-[Summary](#Summary)
+[Overview](#Overview)   <!-- changed to overview for consistency -->
 
 [Steps](#Steps)
 
@@ -11,7 +11,7 @@ _Target Users: SAP Users_   <!-- added target users -->
 
 # Opening the Web Client
 
-## Summary
+## Overview
 
 The Joule Web Client can be opened directly from an SAP application where it is integrated.
 This interface allows users to access conversation management, settings, and AI interaction tools from a single workspace.
