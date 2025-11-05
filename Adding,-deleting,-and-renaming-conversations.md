@@ -1,7 +1,7 @@
 _Target Users: SAP Users_   <!-- added target users -->
 
 # How to Add, Delete, and Rename Conversations
-## Overview   <!-- changed to overview for consistency -->
+## Summary   <!-- changed to overview for consistency --> <!-- 'Summary' is used in all other wiki pages and the template, so have reverted -->
 
 You can manage your conversations in the Joule Web Client by adding new ones, renaming existing ones, or deleting those you no longer need.
 This feature helps you organize your interactions efficiently and maintain a clear record of past discussions.
