@@ -6,6 +6,8 @@ _Target users: SAP users_
 ## Overview
 This explains how your existing SAP permissions automatically work when using Joule through Microsoft Teams or Copilot. You don't need to do anything - the system uses your current access rights to keep your data secure across both platforms.
 
+[![example youtube video](https://img.youtube.com/vi/l6I2DKfkuvE/0.jpg)](https://www.youtube.com/watch?v=l6I2DKfkuvE)
+
 ## How Your Access Works
 Your access rights are the same whether you use Joule directly or through Microsoft 365 Copilot/Microsoft Teams. The system automatically checks your identity and permissions, ensuring you can only see and ask about data you are already authorized to access in SAP systems.
 
