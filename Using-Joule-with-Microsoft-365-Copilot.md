@@ -1,5 +1,7 @@
 _Target users: SAP users_
 
+<!-- Should this be a concept topic? --> 
+
 <!-- ### Difficulty: Intermediate -->
 
 ## Overview
@@ -25,6 +27,7 @@ Joule works inside Microsoft 365 Copilot Business Chat as a custom agent. You ca
 
 ## Important Notes
 
+<!-- There are several standards that define levels of warning messages, for example [IEC/IEEE 82079-1](https://de.wikipedia.org/wiki/IEC/IEEE_82079-1) or [ANSI Z535.6-2023: Safety Info in Manuals and Instructions](https://blog.ansi.org/ansi/ansi-z535-6-2023-product-safety-information/) - the warning level "caution" is reserved for possible death or possible severe injury and would not be applied in non-medical software products. You could use something like "Notice" for material damage, of just "Note" to give the user a tip on how to best proceed.-->
 > [!CAUTION]
 > ### Setup Warning
 >  **In the Joule setup booster:**
