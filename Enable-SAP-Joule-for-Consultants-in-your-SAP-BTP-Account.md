@@ -56,7 +56,6 @@ If you have followed all the steps correctly, the Joule UI should now be visible
 ### Related information:
 * [SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/SAP-Joule-for-Consultants)
 * [Getting started with SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Getting-started-with-SAP-Joule-for-Consultants)
-* [Provisioning SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Provisioning-SAP-Joule-for-Consultants)
   * [Prerequisites and requirements](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Prerequisites-and-requirements)
   * [Creating a BTP Global Account](https://github.com/fraukebecker/tcloc-team-navigators/wiki/How-to-create-a-BTP-Global-Account)
 * [Using SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule-for-Consultants)
