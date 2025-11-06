@@ -51,7 +51,6 @@ Once logged in, you will see your global account(s) in the SAP BTP Cockpit.
 ### Related information:
 * [SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/SAP-Joule-for-Consultants)
 * [Getting started with SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Getting-started-with-SAP-Joule-for-Consultants)
-* [Provisioning SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Provisioning-SAP-Joule-for-Consultants)
   * [Prerequisites and requirements](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Prerequisites-and-requirements)
   * [Enabling SAP Joule for Consultants in your SAP BTP Account](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Enable-SAP-Joule-for-Consultants-in-your-SAP-BTP-Account)
 * [Using SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule-for-Consultants)
