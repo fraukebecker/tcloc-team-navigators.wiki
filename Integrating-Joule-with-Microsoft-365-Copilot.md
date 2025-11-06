@@ -8,7 +8,7 @@ This process connects your SAP Joule AI assistant with Microsoft 365 Copilot, al
 
 ![image of Joule with Microsoft 365 Copilot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRloqPuhhxGHV7ARjYeEXqd3HgJ1AIpzM27Aw&s)
 
-## Before You Begin <!-- According to the template, this could be renamed to "Prerequisites" and moved to the affected task topic. -->
+## Prerequisites <!-- According to the template, this could be renamed to "Prerequisites" and moved to the affected task topic. -->
 
 **Be sure you have:** 
 
