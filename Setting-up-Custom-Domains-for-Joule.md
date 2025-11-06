@@ -1,6 +1,8 @@
 # Before you begin
 _Target users: SAP administrators_
 
+<!-- Looks good to me -->
+
 ## Summary
 
 This section contains a step-by-step guide for how to set up a Custom Domain for Joule. 
