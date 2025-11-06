@@ -1,6 +1,8 @@
 # Setting up Trusted Domains in SAP BTP
 _Target users: SAP administrators_
 
+<!-- Looks good to me -->
+
 ## Summary
 This section explains how to add, configure and save a newly created trusted domain to allow the use of single sign-on (SSO). 
 
