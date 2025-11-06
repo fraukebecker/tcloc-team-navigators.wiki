@@ -21,16 +21,17 @@
 
 ## SAP consultants
 * [SAP Joule for Consultants](/fraukebecker/tcloc-team-navigators/wiki/SAP-Joule-for-Consultants)
-  * [Getting started with SAP Joule for Consultants](/fraukebecker/tcloc-team-navigators/wiki/Getting-started-with-SAP-Joule-for-Consultants)
-  * [Using SAP Joule for Consultants](/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule-for-Consultants)
+* [Getting started with SAP Joule for Consultants](/fraukebecker/tcloc-team-navigators/wiki/Getting-started-with-SAP-Joule-for-Consultants)
   * [Prerequisites and requirements](/fraukebecker/tcloc-team-navigators/wiki/Prerequisites-and-requirements)<br>
   * [Creating a BTP Global Account](/fraukebecker/tcloc-team-navigators/wiki/How-to-create-a-BTP-Global-Account)<br>
   * [Enabling SAP Joule for Consultants in your SAP BTP Account](/fraukebecker/tcloc-team-navigators/wiki/Enable-SAP-Joule-for-Consultants-in-your-SAP-BTP-Account)<br>
+* [Provisioning SAP Joule for Consultants](/fraukebecker/tcloc-team-navigators/wiki/Provisioning-SAP-Joule-for-Consultants)
+* [Using SAP Joule for Consultants](/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule-for-Consultants)
 
 ## SAP administrators
+* [Getting started with Joule](/fraukebecker/tcloc-team-navigators/wiki/Joule-Onboarding-Guide)
 * [Setting up Custom Domains for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule)<br>
-  * [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule#before-you-begin)<br>
-  * [Setting up a Custom Domain](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)<br>
+  * [Setting up a Custom Domain](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-a-Custom-Domain)<br>
   * [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)<br>
   * [Setting up OpenID in the SAP Identity Authentication Tenant](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-OpenID-in-the-SAP-Identity-Authentication-Tenant)<br>
 * [Setting up Trusted Domains in Identity Authentication](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication)<br>
