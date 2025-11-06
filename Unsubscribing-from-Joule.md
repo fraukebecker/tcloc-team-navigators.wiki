@@ -15,7 +15,7 @@ This section explains how to unsubscribe from Joule and delete the service insta
 > 4. You will not be able to access your assistant or the chat data.
 
 ## Prerequisites
-Role: TBC
+To complete these steps you must have the role: TBC    <!-- added full sentence -->
 
 ## Steps
 
