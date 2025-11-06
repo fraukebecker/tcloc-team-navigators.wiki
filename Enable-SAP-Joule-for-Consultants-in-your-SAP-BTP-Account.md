@@ -1,12 +1,21 @@
-_Target Users: Sap Consultants_  <!-- added target users -->
+_Target Users: SAP consultants_  <!-- added target users -->
 
-## Overview
-This page teaches consultants how to activate and configure the SAP Joule AI assistant, enabling them to provide AI-powered support to their clients.  <!-- added overview section -->
+# Enabling SAP Joule for Consultants in your SAP BTP Account
 
+## Summary <!-- changed to summary to match other wiki pages and tempaltes -->
+
+This page explains how to activate and configure the SAP Joule AI assistant, enabling them to provide AI-powered support to their clients.  <!-- added overview section -->
 
 <img width="532" height="306" alt="Image, with Joule you can save one and a half hours a day and increase productivity forty percent" src="https://github.com/user-attachments/assets/ed7d5cd2-8bd0-447b-850c-55dd7f2a171b" />  <!-- added alt text for accessibility -->
 
-## How to Enable SAP Joule for Consultants   <!-- changed heading to keep consistent -->
+## Prerequisites   <!-- added heading for consistency with other wiki pages and tempaltes -->
+
+* Access to the BTP Cockpit.
+* Access to the BTP Global Account.
+
+## Steps 
+
+### Enabling SAP Joule for Consultants   <!-- changed heading to keep consistent -->
 
 1. Go to the ***BTP Cockpit*** with your web browser.  
 2. Check if your global account has the “***Joule***” and “***SAP Joule for Consultants***” entitlements.  
@@ -34,4 +43,20 @@ This page teaches consultants how to activate and configure the SAP Joule AI ass
 18. ***Log in*** with your IAS credentials.  
 19. If you see “***The service is up and running***,” add “***/joule***” at the end of your browser’s URL and press Enter. The Joule UI should appear.
 
+## Result
+If you have followed all the steps correctly, the Joule UI should now be visible.
+
+<!-- added Result heading and moved last step down as result -->
+
+***For more information, watch the video below.***
+
 [![youtube video titled How Joule Simplifies SAP Consulting to Drive Business Transformation](https://img.youtube.com/vi/EsONzsrSFQI/0.jpg)](https://www.youtube.com/watch?v=EsONzsrSFQI)  <!-- added video thumbnail and alt text -->
+
+---
+### Related information:
+* [SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/SAP-Joule-for-Consultants)
+* [Getting started with SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Getting-started-with-SAP-Joule-for-Consultants)
+* [Provisioning SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Provisioning-SAP-Joule-for-Consultants)
+  * [Prerequisites and requirements](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Prerequisites-and-requirements)
+  * [Creating a BTP Global Account](https://github.com/fraukebecker/tcloc-team-navigators/wiki/How-to-create-a-BTP-Global-Account)
+* [Using SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule-for-Consultants)
