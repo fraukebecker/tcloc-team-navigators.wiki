@@ -29,3 +29,5 @@ Required role: subaccount administrator
 
 * [Setting Up Trusted Domains in Identity Authentication](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-Trusted-Domains-in-Identity-Authentication)
 * [Setting up a Custom Domain](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/configure-trusted-domains)
+
+<!-- Review complete, looks good -->
