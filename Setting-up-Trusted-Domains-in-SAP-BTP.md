@@ -21,7 +21,7 @@ Trusted Domain has been set up and the custom Joule domain can now be used for a
 ---
 ### Previous:
 * [Before you begin](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Before-you-begin)
-* [Setting up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)
+* [Setting up a Custom Domain](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-a-Custom-Domain)
 ---
 ### Next:
 * [Setting up OpenID in the SAP Identity Authentication Tenant]() 
