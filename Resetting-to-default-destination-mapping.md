@@ -1,5 +1,5 @@
 _Target users: Tenant administrators_
-
+<!-- Looks good, tanks Frauke-->
 ## Summary
 Tenant administrators can reset to the **Default Destination**, if required, which maps the **System Alias** to the **Default Destination** that is provided from SAP. The **Custom Destination** mapping gets cleared.
 
