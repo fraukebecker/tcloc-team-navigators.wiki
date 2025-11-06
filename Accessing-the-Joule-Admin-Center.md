@@ -1,5 +1,5 @@
 _Target users: Tenant administrators_
-<!-- Looks good to me-->
+<!-- Looks very good and professional-->
 ## Summary
 With your tenant administrator credentials, you can access the Joule Admin Center to customize select admin configurations.
 
