@@ -22,7 +22,6 @@
 ## SAP consultants
 * [SAP Joule for Consultants](/fraukebecker/tcloc-team-navigators/wiki/SAP-Joule-for-Consultants)
 * [Getting started with SAP Joule for Consultants](/fraukebecker/tcloc-team-navigators/wiki/Getting-started-with-SAP-Joule-for-Consultants)
-* [Provisioning SAP Joule for Consultants](/fraukebecker/tcloc-team-navigators/wiki/Provisioning-SAP-Joule-for-Consultants)
   * [Prerequisites and requirements](/fraukebecker/tcloc-team-navigators/wiki/Prerequisites-and-requirements)<br>
   * [Creating a BTP Global Account](/fraukebecker/tcloc-team-navigators/wiki/How-to-create-a-BTP-Global-Account)<br>
   * [Enabling SAP Joule for Consultants in your SAP BTP Account](/fraukebecker/tcloc-team-navigators/wiki/Enable-SAP-Joule-for-Consultants-in-your-SAP-BTP-Account)<br>
