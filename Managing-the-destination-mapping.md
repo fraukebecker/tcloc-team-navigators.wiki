@@ -1,6 +1,6 @@
 ## Before you begin
 _Target users: SAP administrator, customer tenant administrator_
-
+<!-- Looks very good and inspiring, thanks -->
 ## Summary
 The SAP Business Technology Platform (BTP) destination name mapped from SAP is required to connect between Joule and the remote service or API in the target business tenant.
 
