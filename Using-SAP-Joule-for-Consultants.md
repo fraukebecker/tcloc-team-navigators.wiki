@@ -18,7 +18,7 @@ To use SAP Joule for consultants, you must have:
 
 In the conversation input field, enter a clear and specific question. For example:
 
-    `What are the key deliverables during the Discovery phase according to the RISE Methodology?`
+    What are the key deliverables during the Discovery phase according to the RISE Methodology?
 
   Joule will process your query and return concise, reliable answers supported by SAP reference materials.
 
