@@ -1,4 +1,3 @@
-# Setting up Trusted Domains in SAP BTP
 _Target users: SAP administrators_
 
 <!-- Looks good to me -->
