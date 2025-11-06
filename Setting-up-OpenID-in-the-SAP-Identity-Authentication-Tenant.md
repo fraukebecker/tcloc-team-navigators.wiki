@@ -12,7 +12,7 @@ Required role: Custom Domain Administrator
 2. Under Applications and Resources, choose the Applications tile.
 3. Choose the application that you want to edit.
 
-> [!TIP]
+> [!TIP] <!-- Could also just be a note -->
 > Type the name of the application in the search field to filter the list items, or choose the application from the list on the left. Specify the application name for Joule.
 > If you don’t have a created application in your list, you can [create one](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/create-new-application?version=Cloud).
 
