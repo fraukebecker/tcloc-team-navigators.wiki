@@ -46,3 +46,12 @@ A consultant working on an SAP S/4HANA implementation can use Joule to:
 ## Reference
 
 SAP Help Portal – SAP Joule Overview [Using the Joule Web Client](https://help.sap.com/docs/joule/serviceguide/using-joule-as-standalone-application?locale=en-US&state=PRODUCTION&version=CLOUD).
+
+---
+### Related information:
+* [Getting started with SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Getting-started-with-SAP-Joule-for-Consultants)
+* [Provisioning SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Provisioning-SAP-Joule-for-Consultants)
+  * [Prerequisites and requirements](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Prerequisites-and-requirements)
+  * [Creating a BTP Global Account](https://github.com/fraukebecker/tcloc-team-navigators/wiki/How-to-create-a-BTP-Global-Account)
+  * [Enabling SAP Joule for Consultants in your SAP BTP Account](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Enable-SAP-Joule-for-Consultants-in-your-SAP-BTP-Account)
+* [Using SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule-for-Consultants)
