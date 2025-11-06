@@ -42,3 +42,12 @@ By the end of this task, users will be able to successfully launch Joule and int
 
 After completing these steps, you’ll have successfully accessed SAP Joule for Consultants and initiated your first conversation.
 You can now use Joule to explore SAP documentation, interpret ABAP code, or receive consulting guidance for SAP system configurations and troubleshooting.
+
+---
+### Related information:
+* [SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/SAP-Joule-for-Consultants)
+* [Provisioning SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Provisioning-SAP-Joule-for-Consultants)
+  * [Prerequisites and requirements](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Prerequisites-and-requirements)
+  * [Creating a BTP Global Account](https://github.com/fraukebecker/tcloc-team-navigators/wiki/How-to-create-a-BTP-Global-Account)
+  * [Enabling SAP Joule for Consultants in your SAP BTP Account](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Enable-SAP-Joule-for-Consultants-in-your-SAP-BTP-Account)
+* [Using SAP Joule for Consultants](https://github.com/fraukebecker/tcloc-team-navigators/wiki/Using-SAP-Joule-for-Consultants)
