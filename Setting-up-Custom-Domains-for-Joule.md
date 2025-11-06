@@ -22,7 +22,7 @@ Make sure that you have the following authorizations/roles and subscriptions.
 
 ---
 ### Next: 
-* [Setting up a Custom Domain for Joule](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Custom-Domains-for-Joule:-Setting-Up-a-Custom-Domain-for-Joule)<br>
+* [Setting up a Custom Domain](/fraukebecker/tcloc-team-navigators/wiki/Setting-Up-a-Custom-Domain)<br>
 * [Setting up Trusted Domains in SAP BTP](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-Trusted-Domains-in-SAP-BTP)<br>
 * [Setting up OpenID in the SAP Identity Authentication Tenant](/fraukebecker/tcloc-team-navigators/wiki/Setting-up-OpenID-in-the-SAP-Identity-Authentication-Tenant)
 
