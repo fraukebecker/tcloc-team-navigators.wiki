@@ -1,4 +1,3 @@
-# Setting up OpenID in the SAP Identity Authentication Tenant
 _Target users: SAP administrators_
 
 ## Before you begin
@@ -6,7 +5,7 @@ _Target users: SAP administrators_
 This section explains how to set up OpenID in the SAP Identity Authentication Tenant so that users can log in with the same email and password they use for other applications (single sign-on).
 
 ### Prerequisites
-Required role:
+Required role: Custom Domain Administrator
 
 ## Steps
 1. Sign in to the administration console for SAP Cloud Identity Services.
